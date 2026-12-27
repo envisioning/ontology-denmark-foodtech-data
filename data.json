@@ -5661,6 +5661,83 @@
         }
       ]
     },
+    "tech:soft-robotics-actuators-c84fcde8-5156-4b24-92b4-32e4ff6cbb77": {
+      "level": 8,
+      "explainer": "soft-robotics-actuators",
+      "explainer_text": {
+        "headline": "Air pressure inside a soft body bends it without any rigid joint.",
+        "caption": "The compliant material makes contact safer and suits the handling of fragile or irregularly shaped objects."
+      },
+      "description": [
+        "Soft robotics actuators are flexible components made from compliant materials like silicone elastomers, shape-memory alloys, and pneumatic networks. They achieve motion through controlled deformation, bending, and stretching, powered by pneumatic pressure or electroactive polymers. Engineered internal structures direct these large-scale deformations for precise control, enabling complex movements without traditional rigid joints.",
+        "This technology addresses the long-standing challenge of safe human-robot collaboration in industrial settings. Unlike rigid robots, soft actuators offer inherent compliance, making physical contact safe and reducing the need for extensive safety systems. Their adaptability allows for the handling of fragile or irregularly shaped objects and operation in confined spaces, lowering tooling costs and increasing production flexibility.",
+        "Commercial deployments are growing in food processing, electronics manufacturing, and logistics for tasks requiring gentle handling. The automotive industry is exploring their use in collaborative assembly. Advances in materials and control are expected to expand their use into more demanding applications, aligning with Industry 4.0 trends for adaptive, human-centered manufacturing."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1958-07-22",
+          "event": "US patent 2,844,126 (Gaylord, filed 1955) describes a fluid-actuated motor: an elastomer tube in a braided sheath that shortens when pressurised, with a door opener and a hoist as example uses.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2844126A/en",
+            "title": "Fluid actuated motor system and stroking device"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "Toshiba's Suzumori and Tanaka publish the static characteristics of the 3-DOF Flexible Microactuator, a pneumatic fibre-reinforced rubber actuator with internal air chambers that bends and stretches. Arm and walking-robot demos followed.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://robogaku.jp/en/history/manipulation/M-1989-2.html",
+            "title": "Flexible Microactuator (ROBOGAKU history, Manipulation, 1989)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2011",
+          "event": "Whitesides' Harvard team builds its first pneumatic soft gripper from the pneumatic-network actuator design. A lab test shows it lifting an uncooked egg without crushing it and a live mouse unharmed.",
+          "confidence": "low",
+          "source": {
+            "url": "https://techcrunch.com/?p=1464857",
+            "title": "How marine biology inspired Soft Robotics' industrial grippers"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2014-09-10",
+          "event": "Harvard reports an untethered pneumatic soft quadruped (Tolley et al., Soft Robotics 2014) tested in snow, water and flames, and run over by a car.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.harvard.edu/gazette/story/2014/09/cutting-the-cord-on-soft-robots",
+            "title": "Cutting the cord on soft robots"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2015",
+          "event": "Soft Robotics Inc. made its pneumatic soft gripper commercially available in late 2015, fitted to third-party industrial arms such as ABB.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://techcrunch.com/?p=1464857",
+            "title": "How marine biology inspired Soft Robotics' industrial grippers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
+          "verdict": null,
+          "about": {
+            "title": "Soft Robotics Get a Grip",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
+        }
+      ]
+    },
     "tech:automated-milking-systems-69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c": {
       "level": 9,
       "explainer": "automated-milking-systems",
@@ -5735,6 +5812,63 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
+        }
+      ]
+    },
+    "tech:worker-safety-monitoring-systems-1fde17ab-bed4-47d6-ba13-dd0ff1d249b2": {
+      "level": 7,
+      "explainer": "worker-safety-monitoring-systems",
+      "explainer_text": {
+        "headline": "Machine learning reads live camera and sensor data and alerts supervisors to workplace hazards.",
+        "caption": "Teams can act on near misses and risks before injuries occur, instead of only reacting afterwards."
+      },
+      "description": [
+        "Worker Safety Monitoring Systems integrate sensors and computer vision to detect workplace hazards and unsafe worker behavior in real-time. These systems deploy cameras, wearable devices, and environmental monitors to track worker movements, equipment status, and ambient conditions. Computer vision algorithms analyze video feeds for unsafe actions, while wearable sensors monitor physiological indicators and location. Environmental sensors measure air quality and noise levels. Data streams are processed by machine learning platforms to predict incidents and alert supervisors.",
+        "These systems address limitations of traditional safety protocols by providing continuous, objective surveillance. They detect near-miss events and ensure consistent enforcement of personal protective equipment requirements. By capturing granular data, organizations can move from reactive safety cultures to proactive risk management, identifying systemic issues and implementing targeted interventions before injuries occur.",
+        "Early deployments are seen in high-risk sectors like construction, manufacturing, and petrochemicals. While some focus on specific scenarios, comprehensive installations create facility-wide safety networks. As sensor costs decline and AI advances, systems become more sophisticated, offering predictive capabilities based on fatigue, maintenance, and environmental factors. This aligns with Industry 4.0 trends, treating human wellbeing as inseparable from operational excellence."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2007",
+          "event": "Teizer, Lao and Sofer reported experiments with Ultra Wide Band real-time location sensing for active work zone safety and resource tracking on construction sites.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.iaarc.org/publications/proceedings_of_the_24th_isarc/rapid_automated_monitoring_of_construction_site_activities_using_ultrawide_band.html",
+            "title": "Rapid Automated Monitoring of Construction Site Activities Using Ultra-Wide Band"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2010-08",
+          "event": "The Construction Industry Institute published field tests on small, medium and large construction sites of real-time location tracking and proximity alerts that warn workers and equipment operators.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.construction-institute.org/real-time-pro-active-safety-in-construction-version-1-1",
+            "title": "Real-Time Pro-Active Safety in Construction (RS269-1, Version 1.1)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-11-09",
+          "event": "Skanska USA expanded its pilot of Smartvid.io image and video analytics (safety, quality, productivity) on real construction sites after earlier pilot results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.constructiondive.com/news/skanska-usa-smartvidio-partner-to-bring-machine-learning-to-field-data-an/430080",
+            "title": "Skanska USA, Smartvid.io partner to bring machine learning to field data"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Companies must prioritize technology that ensures a safer working environment.",
+          "verdict": "faded",
+          "about": {
+            "title": "Technology-Assisted Workplace Safety",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-585"
         }
       ]
     },
@@ -5882,140 +6016,6 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-658"
-        }
-      ]
-    },
-    "tech:worker-safety-monitoring-systems-1fde17ab-bed4-47d6-ba13-dd0ff1d249b2": {
-      "level": 7,
-      "explainer": "worker-safety-monitoring-systems",
-      "explainer_text": {
-        "headline": "Machine learning reads live camera and sensor data and alerts supervisors to workplace hazards.",
-        "caption": "Teams can act on near misses and risks before injuries occur, instead of only reacting afterwards."
-      },
-      "description": [
-        "Worker Safety Monitoring Systems integrate sensors and computer vision to detect workplace hazards and unsafe worker behavior in real-time. These systems deploy cameras, wearable devices, and environmental monitors to track worker movements, equipment status, and ambient conditions. Computer vision algorithms analyze video feeds for unsafe actions, while wearable sensors monitor physiological indicators and location. Environmental sensors measure air quality and noise levels. Data streams are processed by machine learning platforms to predict incidents and alert supervisors.",
-        "These systems address limitations of traditional safety protocols by providing continuous, objective surveillance. They detect near-miss events and ensure consistent enforcement of personal protective equipment requirements. By capturing granular data, organizations can move from reactive safety cultures to proactive risk management, identifying systemic issues and implementing targeted interventions before injuries occur.",
-        "Early deployments are seen in high-risk sectors like construction, manufacturing, and petrochemicals. While some focus on specific scenarios, comprehensive installations create facility-wide safety networks. As sensor costs decline and AI advances, systems become more sophisticated, offering predictive capabilities based on fatigue, maintenance, and environmental factors. This aligns with Industry 4.0 trends, treating human wellbeing as inseparable from operational excellence."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2007",
-          "event": "Teizer, Lao and Sofer reported experiments with Ultra Wide Band real-time location sensing for active work zone safety and resource tracking on construction sites.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_24th_isarc/rapid_automated_monitoring_of_construction_site_activities_using_ultrawide_band.html",
-            "title": "Rapid Automated Monitoring of Construction Site Activities Using Ultra-Wide Band"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2010-08",
-          "event": "The Construction Industry Institute published field tests on small, medium and large construction sites of real-time location tracking and proximity alerts that warn workers and equipment operators.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.construction-institute.org/real-time-pro-active-safety-in-construction-version-1-1",
-            "title": "Real-Time Pro-Active Safety in Construction (RS269-1, Version 1.1)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-11-09",
-          "event": "Skanska USA expanded its pilot of Smartvid.io image and video analytics (safety, quality, productivity) on real construction sites after earlier pilot results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.constructiondive.com/news/skanska-usa-smartvidio-partner-to-bring-machine-learning-to-field-data-an/430080",
-            "title": "Skanska USA, Smartvid.io partner to bring machine learning to field data"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Companies must prioritize technology that ensures a safer working environment.",
-          "verdict": "faded",
-          "about": {
-            "title": "Technology-Assisted Workplace Safety",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-585"
-        }
-      ]
-    },
-    "tech:soft-robotics-actuators-c84fcde8-5156-4b24-92b4-32e4ff6cbb77": {
-      "level": 8,
-      "explainer": "soft-robotics-actuators",
-      "explainer_text": {
-        "headline": "Air pressure inside a soft body bends it without any rigid joint.",
-        "caption": "The compliant material makes contact safer and suits the handling of fragile or irregularly shaped objects."
-      },
-      "description": [
-        "Soft robotics actuators are flexible components made from compliant materials like silicone elastomers, shape-memory alloys, and pneumatic networks. They achieve motion through controlled deformation, bending, and stretching, powered by pneumatic pressure or electroactive polymers. Engineered internal structures direct these large-scale deformations for precise control, enabling complex movements without traditional rigid joints.",
-        "This technology addresses the long-standing challenge of safe human-robot collaboration in industrial settings. Unlike rigid robots, soft actuators offer inherent compliance, making physical contact safe and reducing the need for extensive safety systems. Their adaptability allows for the handling of fragile or irregularly shaped objects and operation in confined spaces, lowering tooling costs and increasing production flexibility.",
-        "Commercial deployments are growing in food processing, electronics manufacturing, and logistics for tasks requiring gentle handling. The automotive industry is exploring their use in collaborative assembly. Advances in materials and control are expected to expand their use into more demanding applications, aligning with Industry 4.0 trends for adaptive, human-centered manufacturing."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1958-07-22",
-          "event": "US patent 2,844,126 (Gaylord, filed 1955) describes a fluid-actuated motor: an elastomer tube in a braided sheath that shortens when pressurised, with a door opener and a hoist as example uses.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US2844126A/en",
-            "title": "Fluid actuated motor system and stroking device"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1989",
-          "event": "Toshiba's Suzumori and Tanaka publish the static characteristics of the 3-DOF Flexible Microactuator, a pneumatic fibre-reinforced rubber actuator with internal air chambers that bends and stretches. Arm and walking-robot demos followed.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://robogaku.jp/en/history/manipulation/M-1989-2.html",
-            "title": "Flexible Microactuator (ROBOGAKU history, Manipulation, 1989)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2011",
-          "event": "Whitesides' Harvard team builds its first pneumatic soft gripper from the pneumatic-network actuator design. A lab test shows it lifting an uncooked egg without crushing it and a live mouse unharmed.",
-          "confidence": "low",
-          "source": {
-            "url": "https://techcrunch.com/?p=1464857",
-            "title": "How marine biology inspired Soft Robotics' industrial grippers"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2014-09-10",
-          "event": "Harvard reports an untethered pneumatic soft quadruped (Tolley et al., Soft Robotics 2014) tested in snow, water and flames, and run over by a car.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://news.harvard.edu/gazette/story/2014/09/cutting-the-cord-on-soft-robots",
-            "title": "Cutting the cord on soft robots"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2015",
-          "event": "Soft Robotics Inc. made its pneumatic soft gripper commercially available in late 2015, fitted to third-party industrial arms such as ABB.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://techcrunch.com/?p=1464857",
-            "title": "How marine biology inspired Soft Robotics' industrial grippers"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Soft robotics is advancing rapidly, transforming industries from logistics to health care by enabling robots to grip objects with human-like dexterity.",
-          "verdict": null,
-          "about": {
-            "title": "Soft Robotics Get a Grip",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
         }
       ]
     },
