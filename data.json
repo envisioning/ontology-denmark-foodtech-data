@@ -75,7 +75,7 @@
     "language": "en",
     "updated_at": "2026-12-26T10:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"1.5\" cy=\"6\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"1.5 6\" style=\"--x:17.857142857142858%;--y:50%;animation-delay:0ms\" d=\"M6 12A6 6 0 0 1 6 0V2.75A3.25 3.25 0 0 0 6 9.25Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"7\" cy=\"5.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"7 5.5\" style=\"--x:57.142857142857146%;--y:46.42857142857143%;animation-delay:85ms\" d=\"M6.75 6Q6.75 0.5 12 0.5Q12 6 6.75 6Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"9.5\" cy=\"9.5\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"9.5 9.5\" style=\"--x:75%;--y:75%;animation-delay:170ms\" d=\"M11.75 9.5a2.25 2.25 0 1 1-4.5 0a2.25 2.25 0 1 1 4.5 0\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"2.10\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"6 2.10\" style=\"--x:50%;--y:22.1429%;animation-delay:0ms\" d=\"M6.00 0.25C7.18 0.95 7.82 2.18 7.42 3.55C6.95 4.08 6.45 4.35 6.00 4.35C5.55 4.35 5.05 4.08 4.58 3.55C4.18 2.18 4.82 0.95 6.00 0.25Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"3.05\" cy=\"7.45\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"3.05 7.45\" style=\"--x:28.9286%;--y:60.3571%;animation-delay:85ms\" d=\"M1.10 5.30C2.45 5.10 3.75 5.65 4.65 6.75C4.88 7.55 4.78 8.22 4.38 8.70C3.85 9.18 3.05 9.32 2.25 9.02C1.22 8.20 0.78 6.75 1.10 5.30Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"8.95\" cy=\"7.45\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"8.95 7.45\" style=\"--x:71.0714%;--y:60.3571%;animation-delay:170ms\" d=\"M10.90 5.30C11.22 6.75 10.78 8.20 9.75 9.02C8.95 9.32 8.15 9.18 7.62 8.70C7.22 8.22 7.12 7.55 7.35 6.75C8.25 5.65 9.55 5.10 10.90 5.30Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"10.45\" r=\".32\" opacity=\"0\" style=\"animation-delay:255ms\"/><path data-seed=\"6 10.45\" style=\"--x:50%;--y:81.7857%;animation-delay:255ms\" d=\"M5.15 9.15L6.85 9.15L6.85 11.75L5.15 11.75Z\"/></g></svg>",
   "company_map": {
     "nodes": [
       {
@@ -5661,63 +5661,6 @@
         }
       ]
     },
-    "tech:worker-safety-monitoring-systems-1fde17ab-bed4-47d6-ba13-dd0ff1d249b2": {
-      "level": 7,
-      "explainer": "worker-safety-monitoring-systems",
-      "explainer_text": {
-        "headline": "Machine learning reads live camera and sensor data and alerts supervisors to workplace hazards.",
-        "caption": "Teams can act on near misses and risks before injuries occur, instead of only reacting afterwards."
-      },
-      "description": [
-        "Worker Safety Monitoring Systems integrate sensors and computer vision to detect workplace hazards and unsafe worker behavior in real-time. These systems deploy cameras, wearable devices, and environmental monitors to track worker movements, equipment status, and ambient conditions. Computer vision algorithms analyze video feeds for unsafe actions, while wearable sensors monitor physiological indicators and location. Environmental sensors measure air quality and noise levels. Data streams are processed by machine learning platforms to predict incidents and alert supervisors.",
-        "These systems address limitations of traditional safety protocols by providing continuous, objective surveillance. They detect near-miss events and ensure consistent enforcement of personal protective equipment requirements. By capturing granular data, organizations can move from reactive safety cultures to proactive risk management, identifying systemic issues and implementing targeted interventions before injuries occur.",
-        "Early deployments are seen in high-risk sectors like construction, manufacturing, and petrochemicals. While some focus on specific scenarios, comprehensive installations create facility-wide safety networks. As sensor costs decline and AI advances, systems become more sophisticated, offering predictive capabilities based on fatigue, maintenance, and environmental factors. This aligns with Industry 4.0 trends, treating human wellbeing as inseparable from operational excellence."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2007",
-          "event": "Teizer, Lao and Sofer reported experiments with Ultra Wide Band real-time location sensing for active work zone safety and resource tracking on construction sites.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.iaarc.org/publications/proceedings_of_the_24th_isarc/rapid_automated_monitoring_of_construction_site_activities_using_ultrawide_band.html",
-            "title": "Rapid Automated Monitoring of Construction Site Activities Using Ultra-Wide Band"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2010-08",
-          "event": "The Construction Industry Institute published field tests on small, medium and large construction sites of real-time location tracking and proximity alerts that warn workers and equipment operators.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.construction-institute.org/real-time-pro-active-safety-in-construction-version-1-1",
-            "title": "Real-Time Pro-Active Safety in Construction (RS269-1, Version 1.1)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-11-09",
-          "event": "Skanska USA expanded its pilot of Smartvid.io image and video analytics (safety, quality, productivity) on real construction sites after earlier pilot results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.constructiondive.com/news/skanska-usa-smartvidio-partner-to-bring-machine-learning-to-field-data-an/430080",
-            "title": "Skanska USA, Smartvid.io partner to bring machine learning to field data"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Companies must prioritize technology that ensures a safer working environment.",
-          "verdict": "faded",
-          "about": {
-            "title": "Technology-Assisted Workplace Safety",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-585"
-        }
-      ]
-    },
     "tech:soft-robotics-actuators-c84fcde8-5156-4b24-92b4-32e4ff6cbb77": {
       "level": 8,
       "explainer": "soft-robotics-actuators",
@@ -5792,6 +5735,581 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-421"
+        }
+      ]
+    },
+    "tech:collaborative-industrial-robots-11045fff-7fea-438e-867b-1ff63217e6e9": {
+      "level": 9,
+      "explainer": "collaborative-industrial-robots",
+      "explainer_text": {
+        "headline": "A cobot senses a touch as a change in joint torque and stops pushing.",
+        "caption": "With limited force and rounded edges, contact stays below injury thresholds, so people can work beside the robot without a safety cage."
+      },
+      "description": [
+        "Collaborative robots, or cobots, enable direct physical interaction between humans and robots on the factory floor without safety cages. They achieve this through advanced force and torque sensing, real-time motion monitoring, and intelligent control algorithms. Mechanical designs feature rounded edges, compliant surfaces, and power-limiting mechanisms to ensure any contact with a human operator remains below injury thresholds. Lightweight materials and compact actuators further reduce potential impact forces.",
+        "Cobots address manufacturing needs for flexibility and human-robot synergy, offering an accessible automation solution for SMEs. They excel in tasks requiring frequent changeovers or human judgment alongside robotic precision, such as in assembly operations where cobots handle repetitive tasks while humans perform quality checks. This approach augments human labor, allowing workers to focus on higher-value activities.",
+        "Cobots are deployed across automotive, electronics, and pharmaceutical sectors, particularly where labor shortages exist or ergonomics are a concern. Ongoing research focuses on enhanced sensing, intuitive programming, and AI integration for adaptive learning. Future developments aim for sophisticated human-robot teaming and predictive safety systems."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1996-02",
+          "event": "Colgate and Peshkin (Northwestern, GM Foundation funding) file US 5,923,129 for a cobot, a device for direct physical interaction with a human in a shared workspace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://peshkin.mech.northwestern.edu/cobot",
+            "title": "Cobots - Peshkin Lab, Northwestern University"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1996-11",
+          "event": "Northwestern team reports a built three-wheeled cobot prototype, 'Scooter', with computer-steered wheels and no drive motor, presented at a conference in Atlanta.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://peshkin.mech.northwestern.edu/cobot/pressrels96/pr1196.html",
+            "title": "COBOT: A KINDER, GENTLER ROBOT"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2003",
+          "event": "DLR presents the LWR III lightweight arm with joint torque sensing and immediate collision detection, built for safe human-robot interaction.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.dlr.de/en/rm/research/robotic-systems/arms/lwr-iii/history-of-the-dlr-lwr",
+            "title": "History of the DLR LWR"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2008-12",
+          "event": "Universal Robots sells its first UR5 collaborative arm to Linatex, which runs it for CNC machine tending alongside staff with no fence.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.universal-robots.com/about-universal-robots/news-centre/universal-robots-celebrates-10-year-anniversary-of-selling-the-world-s-first-commercially-viable-collaborative-robot/",
+            "title": "Universal Robots celebrates 10-year anniversary of selling the world's first commercially viable collaborative robot"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023",
+          "event": "IFR data show cobots at 10.5% of the 541,302 industrial robots installed worldwide in 2023. This is routine use at scale across vendors.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ifr.org/news/how-robots-work-alongside-humans/",
+            "title": "How robots work alongside humans"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2016,
+          "statement": "Robots that communicate in real-time and cooperate on projects make a strong team.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Collaborative robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-026"
+        },
+        {
+          "year": 2018,
+          "statement": "ARK Believes Collaborative Robots Should Gain Market Share",
+          "verdict": "miss",
+          "about": {
+            "title": "Collaborative robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2018-008"
+        },
+        {
+          "year": 2019,
+          "statement": "Collaborative Robotics",
+          "verdict": "persisted",
+          "about": {
+            "title": "Collaborative Robotics",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-148"
+        },
+        {
+          "year": 2020,
+          "statement": "Collaborative robots—or cobots—work alongside humans or together with other machines.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Collaborative robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-171"
+        },
+        {
+          "year": 2021,
+          "statement": "Collaborative robots— or cobots—work alongside humans or together with other machines.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Cobots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-353"
+        },
+        {
+          "year": 2022,
+          "statement": "Collaborative robots—or cobots—have been in use across various industrial settings for years.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Cobots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-346"
+        },
+        {
+          "year": 2024,
+          "statement": "Autonomous cobots—robots that work next to human workers— and other equipment are augmenting the warehouse and delivery spheres with safety and efficiency.",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Cobots for Warehousing and Delivery",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-677"
+        },
+        {
+          "year": 2025,
+          "statement": "Autonomous collaborative robots (cobots) are revolutionizing warehousing and delivery by improving operational efficiency, stock accuracy, and workflow management.",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Cobots for Optimization",
+            "relation": "broader"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-658"
+        }
+      ]
+    },
+    "tech:worker-safety-monitoring-systems-1fde17ab-bed4-47d6-ba13-dd0ff1d249b2": {
+      "level": 7,
+      "explainer": "worker-safety-monitoring-systems",
+      "explainer_text": {
+        "headline": "Machine learning reads live camera and sensor data and alerts supervisors to workplace hazards.",
+        "caption": "Teams can act on near misses and risks before injuries occur, instead of only reacting afterwards."
+      },
+      "description": [
+        "Worker Safety Monitoring Systems integrate sensors and computer vision to detect workplace hazards and unsafe worker behavior in real-time. These systems deploy cameras, wearable devices, and environmental monitors to track worker movements, equipment status, and ambient conditions. Computer vision algorithms analyze video feeds for unsafe actions, while wearable sensors monitor physiological indicators and location. Environmental sensors measure air quality and noise levels. Data streams are processed by machine learning platforms to predict incidents and alert supervisors.",
+        "These systems address limitations of traditional safety protocols by providing continuous, objective surveillance. They detect near-miss events and ensure consistent enforcement of personal protective equipment requirements. By capturing granular data, organizations can move from reactive safety cultures to proactive risk management, identifying systemic issues and implementing targeted interventions before injuries occur.",
+        "Early deployments are seen in high-risk sectors like construction, manufacturing, and petrochemicals. While some focus on specific scenarios, comprehensive installations create facility-wide safety networks. As sensor costs decline and AI advances, systems become more sophisticated, offering predictive capabilities based on fatigue, maintenance, and environmental factors. This aligns with Industry 4.0 trends, treating human wellbeing as inseparable from operational excellence."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2007",
+          "event": "Teizer, Lao and Sofer reported experiments with Ultra Wide Band real-time location sensing for active work zone safety and resource tracking on construction sites.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.iaarc.org/publications/proceedings_of_the_24th_isarc/rapid_automated_monitoring_of_construction_site_activities_using_ultrawide_band.html",
+            "title": "Rapid Automated Monitoring of Construction Site Activities Using Ultra-Wide Band"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2010-08",
+          "event": "The Construction Industry Institute published field tests on small, medium and large construction sites of real-time location tracking and proximity alerts that warn workers and equipment operators.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.construction-institute.org/real-time-pro-active-safety-in-construction-version-1-1",
+            "title": "Real-Time Pro-Active Safety in Construction (RS269-1, Version 1.1)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2016-11-09",
+          "event": "Skanska USA expanded its pilot of Smartvid.io image and video analytics (safety, quality, productivity) on real construction sites after earlier pilot results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.constructiondive.com/news/skanska-usa-smartvidio-partner-to-bring-machine-learning-to-field-data-an/430080",
+            "title": "Skanska USA, Smartvid.io partner to bring machine learning to field data"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Companies must prioritize technology that ensures a safer working environment.",
+          "verdict": "faded",
+          "about": {
+            "title": "Technology-Assisted Workplace Safety",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-585"
+        }
+      ]
+    },
+    "tech:cultured-meat-production-b391af73-6942-49dc-87e0-28466b79c057": {
+      "level": 8,
+      "explainer": "cultured-meat-production",
+      "explainer_text": {
+        "headline": "Animal muscle tissue grows from isolated cells in a bioreactor, not inside livestock.",
+        "caption": "Meat can be made apart from traditional farming, though expensive growth factors and culture media remain a hurdle."
+      },
+      "description": [
+        "Cultivated meat bioreactor technology focuses on producing animal protein from cell cultures within controlled environments, bypassing traditional animal agriculture. Companies are developing proprietary bioreactor designs, optimizing growth media, and employing tissue engineering techniques to create meat products without slaughter. This approach addresses food security, environmental sustainability, and ethical concerns.",
+        "Israel has emerged as a significant hub for this technology, with companies like Aleph Farms, SuperMeat, and Future Meat Technologies. Aleph Farms received the world's first regulatory approval for cultivated beef in 2024, demonstrating a key step towards market readiness. The ongoing development of bioreactor performance modeling and simulation frameworks, as seen in recent research, is crucial for improving yield prediction and optimizing production processes. The cultivation of cells on plant-based scaffolds in single-use bioreactors also represents an area of active development.",
+        "While significant progress has been made, including a substantial reduction in production costs, widespread commercial deployment is still developing. The technology's ability to disrupt the global meat industry hinges on continued scaling, cost reduction, and broader regulatory acceptance. Israel's early-mover advantage in regulatory approval and production scaling positions it to influence global adoption."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1912",
+          "event": "Alexis Carrel kept a piece of chick heart muscle alive in a Petri dish, showing muscle tissue can survive and grow outside the body.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Timeline_of_cellular_agriculture",
+            "title": "Timeline of cellular agriculture"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1931-12",
+          "event": "Winston Churchill's essay 'Fifty Years Hence' proposed growing chicken breast or wing separately 'under a suitable medium' instead of raising whole animals.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://quoteinvestigator.com/2017/01/22/meat/",
+            "title": "We Shall Escape the Absurdity of Growing a Whole Chicken in Order To Eat the Breast or Wing"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2002",
+          "event": "Benjaminson, Gilchriest and Lorenz grew goldfish muscle explants in vitro, and the harvested tissue resembled fish fillets.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://stafforini.com/works/benjaminson-2002-vitro-edible-muscle/",
+            "title": "In vitro edible muscle protein production system (MPPS): Stage 1, fish"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2018-12-13",
+          "event": "Aleph Farms announced the first cell-grown minute steak, a thin cut made from cultured cells in its Israeli lab.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jpost.com/israel-news/israeli-food-tech-start-up-produces-worlds-first-cell-grown-steak-574260",
+            "title": "Israeli food-tech start-up produces world's first cell-grown steak"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-11-20",
+          "event": "SuperMeat opened a test restaurant, The Chicken, in Ness Ziona next to its production facility. Invited diners ate cultured chicken and gave feedback.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.timesofisrael.com/worlds-1st-lab-grown-meat-restaurant-opens-in-tel-aviv-suburb/",
+            "title": "World's 1st lab-grown meat restaurant opens in Tel Aviv suburb"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-12-02",
+          "event": "Singapore Food Agency approved Eat Just's bioreactor-grown cultivated chicken for commercial sale, the first approval anywhere. Israel followed on 2024-01-17 with the first beef approval, to Aleph Farms.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/2020/12/01/eat-just-to-sell-lab-grown-meat-in-singapore-after-gaining-world-first-regulatory-approval",
+            "title": "Eat Just to sell lab-grown meat in Singapore after gaining world-first regulatory approval"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Biotech - Cultured or Artificial Tissue: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Biotech - Cultured or Artificial Tissue",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-026"
+        },
+        {
+          "year": 2019,
+          "statement": "Biotech - Cultured or Artificial Tissue: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Biotech - Cultured or Artificial Tissue",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-001"
+        },
+        {
+          "year": 2020,
+          "statement": "In 2021, once-ridiculed lab-grown meat will make its way onto consumers' plates while accelerating the overhaul of the traditional livestock industry.",
+          "verdict": "faded",
+          "about": {
+            "title": "Cultivated meat",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/trendwatching-2021-020"
+        },
+        {
+          "year": 2022,
+          "statement": "Late in 2020, Singapore approved a local competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a U.S. company to produce cultured chicken nuggets for its residents.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Cultured Meat",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-471"
+        },
+        {
+          "year": 2023,
+          "statement": "In 2020, Singapore approved a competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a US company to produce cultured chicken nuggets for its residents.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Cultured Proteins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-037"
+        },
+        {
+          "year": 2023,
+          "statement": "Present estimates suggest that cultivated meat could provide 0.5 percent of the world’s meat supply by 2030, representing billions of pounds of meat and up to $25 billion in revenue.",
+          "verdict": null,
+          "about": {
+            "title": "Cultivated meat",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-023"
+        },
+        {
+          "year": 2024,
+          "statement": "There is growing interest in cultivated meat, which is produced from animal cells in a lab or biomanufacturing plant, which offers an environmentally friendly (and, let’s face it, animal-friendly) alternative to traditional meat production.",
+          "verdict": null,
+          "about": {
+            "title": "Lab-Grown Meat Is Going Mainstream",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-215"
+        }
+      ]
+    },
+    "tech:cultivated-meat-bioreactor-technology-8ca6518e-ef32-4f46-b1a0-9551a9830136": {
+      "level": 8,
+      "explainer": "cultivated-meat-bioreactors",
+      "explainer_text": {
+        "headline": "Animal cells multiply in a bioreactor and grow into meat without slaughter.",
+        "caption": "In 2024 Israel gave Aleph Farms the first regulatory approval for cultivated beef."
+      },
+      "description": [
+        "Cultivated meat bioreactor technology focuses on producing animal protein from cell cultures within controlled environments, bypassing traditional animal agriculture. Companies are developing proprietary bioreactor designs, optimizing growth media, and employing tissue engineering techniques to create meat products without slaughter. This approach addresses food security, environmental sustainability, and ethical concerns.",
+        "Israel has emerged as a significant hub for this technology, with companies like Aleph Farms, SuperMeat, and Future Meat Technologies. Aleph Farms received the world's first regulatory approval for cultivated beef in 2024, demonstrating a key step towards market readiness. The ongoing development of bioreactor performance modeling and simulation frameworks, as seen in recent research, is crucial for improving yield prediction and optimizing production processes. The cultivation of cells on plant-based scaffolds in single-use bioreactors also represents an area of active development.",
+        "While significant progress has been made, including a substantial reduction in production costs, widespread commercial deployment is still developing. The technology's ability to disrupt the global meat industry hinges on continued scaling, cost reduction, and broader regulatory acceptance. Israel's early-mover advantage in regulatory approval and production scaling positions it to influence global adoption."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1912",
+          "event": "Alexis Carrel kept a piece of chick heart muscle alive in a Petri dish, showing muscle tissue can survive and grow outside the body.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Timeline_of_cellular_agriculture",
+            "title": "Timeline of cellular agriculture"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1931-12",
+          "event": "Winston Churchill's essay 'Fifty Years Hence' proposed growing chicken breast or wing separately 'under a suitable medium' instead of raising whole animals.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://quoteinvestigator.com/2017/01/22/meat/",
+            "title": "We Shall Escape the Absurdity of Growing a Whole Chicken in Order To Eat the Breast or Wing"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2002",
+          "event": "Benjaminson, Gilchriest and Lorenz grew goldfish muscle explants in vitro, and the harvested tissue resembled fish fillets.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://stafforini.com/works/benjaminson-2002-vitro-edible-muscle/",
+            "title": "In vitro edible muscle protein production system (MPPS): Stage 1, fish"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2018-12-13",
+          "event": "Aleph Farms announced the first cell-grown minute steak, a thin cut made from cultured cells in its Israeli lab.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.jpost.com/israel-news/israeli-food-tech-start-up-produces-worlds-first-cell-grown-steak-574260",
+            "title": "Israeli food-tech start-up produces world's first cell-grown steak"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-11-20",
+          "event": "SuperMeat opened a test restaurant, The Chicken, in Ness Ziona next to its production facility. Invited diners ate cultured chicken and gave feedback.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.timesofisrael.com/worlds-1st-lab-grown-meat-restaurant-opens-in-tel-aviv-suburb/",
+            "title": "World's 1st lab-grown meat restaurant opens in Tel Aviv suburb"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-12-02",
+          "event": "Singapore Food Agency approved Eat Just's bioreactor-grown cultivated chicken for commercial sale, the first approval anywhere. Israel followed on 2024-01-17 with the first beef approval, to Aleph Farms.",
+          "confidence": "high",
+          "source": {
+            "url": "https://techcrunch.com/2020/12/01/eat-just-to-sell-lab-grown-meat-in-singapore-after-gaining-world-first-regulatory-approval",
+            "title": "Eat Just to sell lab-grown meat in Singapore after gaining world-first regulatory approval"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Biotech - Cultured or Artificial Tissue: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Biotech - Cultured or Artificial Tissue",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-026"
+        },
+        {
+          "year": 2019,
+          "statement": "Biotech - Cultured or Artificial Tissue: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Biotech - Cultured or Artificial Tissue",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-001"
+        },
+        {
+          "year": 2020,
+          "statement": "In 2021, once-ridiculed lab-grown meat will make its way onto consumers' plates while accelerating the overhaul of the traditional livestock industry.",
+          "verdict": "faded",
+          "about": {
+            "title": "Cultivated meat",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/trendwatching-2021-020"
+        },
+        {
+          "year": 2022,
+          "statement": "Late in 2020, Singapore approved a local competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a U.S. company to produce cultured chicken nuggets for its residents.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Cultured Meat",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-471"
+        },
+        {
+          "year": 2023,
+          "statement": "In 2020, Singapore approved a competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a US company to produce cultured chicken nuggets for its residents.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Cultured Proteins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-037"
+        },
+        {
+          "year": 2023,
+          "statement": "Present estimates suggest that cultivated meat could provide 0.5 percent of the world’s meat supply by 2030, representing billions of pounds of meat and up to $25 billion in revenue.",
+          "verdict": null,
+          "about": {
+            "title": "Cultivated meat",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-023"
+        },
+        {
+          "year": 2024,
+          "statement": "There is growing interest in cultivated meat, which is produced from animal cells in a lab or biomanufacturing plant, which offers an environmentally friendly (and, let’s face it, animal-friendly) alternative to traditional meat production.",
+          "verdict": null,
+          "about": {
+            "title": "Lab-Grown Meat Is Going Mainstream",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-215"
+        }
+      ]
+    },
+    "tech:automated-milking-systems-69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c": {
+      "level": 9,
+      "explainer": "automated-milking-systems",
+      "explainer_text": {
+        "headline": "The cow chooses when to be milked, and sensors in the milk line monitor its health.",
+        "caption": "The readings feed herd software that can guide feed rations or flag the need for a vet."
+      },
+      "description": [
+        "Automated milking systems (AMS) represent a significant advancement in dairy farm operations, with major commercial players like Lely, DeLaval, and GEA offering robotic milking stations. These systems empower cows to self-select their milking times, a departure from traditional fixed schedules. Integrated inline sensors continuously monitor key health metrics, such as somatic cell count, with the data feeding into herd analytics platforms. These insights can then guide adjustments to feed rations or flag the need for veterinary attention, enabling more precise, data-driven herd management.",
+        "As of late 2026, AMS are primarily adopted by larger dairies, with high capital expenditure remaining a barrier for smaller operations. However, the development of plug-and-play retrofit options is anticipated to broaden accessibility. The benefits extend beyond labor reduction and increased milking frequency; flexible routines for cows can lead to improved milk yield and overall herd welfare, addressing critical labor shortages and evolving welfare standards in the agricultural sector. While most systems focus on individual cow milking, newer models like GEA's DairyRobot R9600 are exploring batch milking at fixed times, indicating ongoing innovation within the AMS space.",
+        "The economic viability of AMS is supported by research into optimal milking frequencies, such as the analysis of early-lactation milking in automated systems. Furthermore, advancements in data analysis are enabling more sophisticated applications, including the estimation of feed intake and milk yields, further enhancing the value proposition of these automated technologies for modern dairy farming."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1971",
+          "event": "The first automatic milking system was patented in former East Germany.",
+          "confidence": "low",
+          "source": {
+            "url": "https://roboticsbiz.com/history-of-automatic-milking-systems-ams-timeline/",
+            "title": "History of automatic milking systems (AMS) - Timeline"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1984",
+          "event": "IMAG ran an 11-week trial of voluntary milking on its experimental farm De Vijf Roeden. Cows visited the feeder about 5.4 times a day and gave about 5 kg more milk than with twice-daily milking. Students attached the clusters by hand.",
+          "confidence": "low",
+          "source": {
+            "url": "https://animal-health-management.blogspot.com/2012/03/automatic-milking-little-history.html",
+            "title": "Automatic milking: a little history"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1992",
+          "event": "The Lely Astronaut prototype milked its first cow in summer 1992. Lely installed the prototype at two Dutch dairy farms.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.lely.com/global/company/heritage/",
+            "title": "The history of Lely"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1995",
+          "event": "Lely made the official market introduction of the Astronaut milking robot.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.lely.com/global/company/heritage/",
+            "title": "The history of Lely"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2020",
+          "event": "AMS manufacturers estimated about 50,000 units installed worldwide, mostly in Europe and Canada.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7912558",
+            "title": "Review of automatic milking systems (PMC7912558)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2014,
+          "statement": "Products and services using Agricultural robots are generally available around 2021",
+          "verdict": "hit",
+          "about": {
+            "title": "Agricultural robots",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
         }
       ]
     },
@@ -6126,524 +6644,6 @@
             "relation": "broader"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-226"
-        }
-      ]
-    },
-    "tech:collaborative-industrial-robots-11045fff-7fea-438e-867b-1ff63217e6e9": {
-      "level": 9,
-      "explainer": "collaborative-industrial-robots",
-      "explainer_text": {
-        "headline": "A cobot senses a touch as a change in joint torque and stops pushing.",
-        "caption": "With limited force and rounded edges, contact stays below injury thresholds, so people can work beside the robot without a safety cage."
-      },
-      "description": [
-        "Collaborative robots, or cobots, enable direct physical interaction between humans and robots on the factory floor without safety cages. They achieve this through advanced force and torque sensing, real-time motion monitoring, and intelligent control algorithms. Mechanical designs feature rounded edges, compliant surfaces, and power-limiting mechanisms to ensure any contact with a human operator remains below injury thresholds. Lightweight materials and compact actuators further reduce potential impact forces.",
-        "Cobots address manufacturing needs for flexibility and human-robot synergy, offering an accessible automation solution for SMEs. They excel in tasks requiring frequent changeovers or human judgment alongside robotic precision, such as in assembly operations where cobots handle repetitive tasks while humans perform quality checks. This approach augments human labor, allowing workers to focus on higher-value activities.",
-        "Cobots are deployed across automotive, electronics, and pharmaceutical sectors, particularly where labor shortages exist or ergonomics are a concern. Ongoing research focuses on enhanced sensing, intuitive programming, and AI integration for adaptive learning. Future developments aim for sophisticated human-robot teaming and predictive safety systems."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1996-02",
-          "event": "Colgate and Peshkin (Northwestern, GM Foundation funding) file US 5,923,129 for a cobot, a device for direct physical interaction with a human in a shared workspace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://peshkin.mech.northwestern.edu/cobot",
-            "title": "Cobots - Peshkin Lab, Northwestern University"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1996-11",
-          "event": "Northwestern team reports a built three-wheeled cobot prototype, 'Scooter', with computer-steered wheels and no drive motor, presented at a conference in Atlanta.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://peshkin.mech.northwestern.edu/cobot/pressrels96/pr1196.html",
-            "title": "COBOT: A KINDER, GENTLER ROBOT"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2003",
-          "event": "DLR presents the LWR III lightweight arm with joint torque sensing and immediate collision detection, built for safe human-robot interaction.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.dlr.de/en/rm/research/robotic-systems/arms/lwr-iii/history-of-the-dlr-lwr",
-            "title": "History of the DLR LWR"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2008-12",
-          "event": "Universal Robots sells its first UR5 collaborative arm to Linatex, which runs it for CNC machine tending alongside staff with no fence.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.universal-robots.com/about-universal-robots/news-centre/universal-robots-celebrates-10-year-anniversary-of-selling-the-world-s-first-commercially-viable-collaborative-robot/",
-            "title": "Universal Robots celebrates 10-year anniversary of selling the world's first commercially viable collaborative robot"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023",
-          "event": "IFR data show cobots at 10.5% of the 541,302 industrial robots installed worldwide in 2023. This is routine use at scale across vendors.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ifr.org/news/how-robots-work-alongside-humans/",
-            "title": "How robots work alongside humans"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2016,
-          "statement": "Robots that communicate in real-time and cooperate on projects make a strong team.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Collaborative robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2017-026"
-        },
-        {
-          "year": 2018,
-          "statement": "ARK Believes Collaborative Robots Should Gain Market Share",
-          "verdict": "miss",
-          "about": {
-            "title": "Collaborative robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2018-008"
-        },
-        {
-          "year": 2019,
-          "statement": "Collaborative Robotics",
-          "verdict": "persisted",
-          "about": {
-            "title": "Collaborative Robotics",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-148"
-        },
-        {
-          "year": 2020,
-          "statement": "Collaborative robots—or cobots—work alongside humans or together with other machines.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Collaborative robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-171"
-        },
-        {
-          "year": 2021,
-          "statement": "Collaborative robots— or cobots—work alongside humans or together with other machines.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Cobots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-353"
-        },
-        {
-          "year": 2022,
-          "statement": "Collaborative robots—or cobots—have been in use across various industrial settings for years.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Cobots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-346"
-        },
-        {
-          "year": 2024,
-          "statement": "Autonomous cobots—robots that work next to human workers— and other equipment are augmenting the warehouse and delivery spheres with safety and efficiency.",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Cobots for Warehousing and Delivery",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-677"
-        },
-        {
-          "year": 2025,
-          "statement": "Autonomous collaborative robots (cobots) are revolutionizing warehousing and delivery by improving operational efficiency, stock accuracy, and workflow management.",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Cobots for Optimization",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-658"
-        }
-      ]
-    },
-    "tech:automated-milking-systems-69f8c2b4-6a7c-4c63-86e5-0fd56ac28c2c": {
-      "level": 9,
-      "explainer": "automated-milking-systems",
-      "explainer_text": {
-        "headline": "The cow chooses when to be milked, and sensors in the milk line monitor its health.",
-        "caption": "The readings feed herd software that can guide feed rations or flag the need for a vet."
-      },
-      "description": [
-        "Automated milking systems (AMS) represent a significant advancement in dairy farm operations, with major commercial players like Lely, DeLaval, and GEA offering robotic milking stations. These systems empower cows to self-select their milking times, a departure from traditional fixed schedules. Integrated inline sensors continuously monitor key health metrics, such as somatic cell count, with the data feeding into herd analytics platforms. These insights can then guide adjustments to feed rations or flag the need for veterinary attention, enabling more precise, data-driven herd management.",
-        "As of late 2026, AMS are primarily adopted by larger dairies, with high capital expenditure remaining a barrier for smaller operations. However, the development of plug-and-play retrofit options is anticipated to broaden accessibility. The benefits extend beyond labor reduction and increased milking frequency; flexible routines for cows can lead to improved milk yield and overall herd welfare, addressing critical labor shortages and evolving welfare standards in the agricultural sector. While most systems focus on individual cow milking, newer models like GEA's DairyRobot R9600 are exploring batch milking at fixed times, indicating ongoing innovation within the AMS space.",
-        "The economic viability of AMS is supported by research into optimal milking frequencies, such as the analysis of early-lactation milking in automated systems. Furthermore, advancements in data analysis are enabling more sophisticated applications, including the estimation of feed intake and milk yields, further enhancing the value proposition of these automated technologies for modern dairy farming."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1971",
-          "event": "The first automatic milking system was patented in former East Germany.",
-          "confidence": "low",
-          "source": {
-            "url": "https://roboticsbiz.com/history-of-automatic-milking-systems-ams-timeline/",
-            "title": "History of automatic milking systems (AMS) - Timeline"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1984",
-          "event": "IMAG ran an 11-week trial of voluntary milking on its experimental farm De Vijf Roeden. Cows visited the feeder about 5.4 times a day and gave about 5 kg more milk than with twice-daily milking. Students attached the clusters by hand.",
-          "confidence": "low",
-          "source": {
-            "url": "https://animal-health-management.blogspot.com/2012/03/automatic-milking-little-history.html",
-            "title": "Automatic milking: a little history"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1992",
-          "event": "The Lely Astronaut prototype milked its first cow in summer 1992. Lely installed the prototype at two Dutch dairy farms.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.lely.com/global/company/heritage/",
-            "title": "The history of Lely"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "1995",
-          "event": "Lely made the official market introduction of the Astronaut milking robot.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.lely.com/global/company/heritage/",
-            "title": "The history of Lely"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2020",
-          "event": "AMS manufacturers estimated about 50,000 units installed worldwide, mostly in Europe and Canada.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7912558",
-            "title": "Review of automatic milking systems (PMC7912558)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2014,
-          "statement": "Products and services using Agricultural robots are generally available around 2021",
-          "verdict": "hit",
-          "about": {
-            "title": "Agricultural robots",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-horizons-2014-039"
-        }
-      ]
-    },
-    "tech:cultured-meat-production-b391af73-6942-49dc-87e0-28466b79c057": {
-      "level": 8,
-      "explainer": "cultured-meat-production",
-      "explainer_text": {
-        "headline": "Animal muscle tissue grows from isolated cells in a bioreactor, not inside livestock.",
-        "caption": "Meat can be made apart from traditional farming, though expensive growth factors and culture media remain a hurdle."
-      },
-      "description": [
-        "Cultivated meat bioreactor technology focuses on producing animal protein from cell cultures within controlled environments, bypassing traditional animal agriculture. Companies are developing proprietary bioreactor designs, optimizing growth media, and employing tissue engineering techniques to create meat products without slaughter. This approach addresses food security, environmental sustainability, and ethical concerns.",
-        "Israel has emerged as a significant hub for this technology, with companies like Aleph Farms, SuperMeat, and Future Meat Technologies. Aleph Farms received the world's first regulatory approval for cultivated beef in 2024, demonstrating a key step towards market readiness. The ongoing development of bioreactor performance modeling and simulation frameworks, as seen in recent research, is crucial for improving yield prediction and optimizing production processes. The cultivation of cells on plant-based scaffolds in single-use bioreactors also represents an area of active development.",
-        "While significant progress has been made, including a substantial reduction in production costs, widespread commercial deployment is still developing. The technology's ability to disrupt the global meat industry hinges on continued scaling, cost reduction, and broader regulatory acceptance. Israel's early-mover advantage in regulatory approval and production scaling positions it to influence global adoption."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1912",
-          "event": "Alexis Carrel kept a piece of chick heart muscle alive in a Petri dish, showing muscle tissue can survive and grow outside the body.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Timeline_of_cellular_agriculture",
-            "title": "Timeline of cellular agriculture"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1931-12",
-          "event": "Winston Churchill's essay 'Fifty Years Hence' proposed growing chicken breast or wing separately 'under a suitable medium' instead of raising whole animals.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://quoteinvestigator.com/2017/01/22/meat/",
-            "title": "We Shall Escape the Absurdity of Growing a Whole Chicken in Order To Eat the Breast or Wing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2002",
-          "event": "Benjaminson, Gilchriest and Lorenz grew goldfish muscle explants in vitro, and the harvested tissue resembled fish fillets.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://stafforini.com/works/benjaminson-2002-vitro-edible-muscle/",
-            "title": "In vitro edible muscle protein production system (MPPS): Stage 1, fish"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2018-12-13",
-          "event": "Aleph Farms announced the first cell-grown minute steak, a thin cut made from cultured cells in its Israeli lab.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jpost.com/israel-news/israeli-food-tech-start-up-produces-worlds-first-cell-grown-steak-574260",
-            "title": "Israeli food-tech start-up produces world's first cell-grown steak"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-11-20",
-          "event": "SuperMeat opened a test restaurant, The Chicken, in Ness Ziona next to its production facility. Invited diners ate cultured chicken and gave feedback.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.timesofisrael.com/worlds-1st-lab-grown-meat-restaurant-opens-in-tel-aviv-suburb/",
-            "title": "World's 1st lab-grown meat restaurant opens in Tel Aviv suburb"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2020-12-02",
-          "event": "Singapore Food Agency approved Eat Just's bioreactor-grown cultivated chicken for commercial sale, the first approval anywhere. Israel followed on 2024-01-17 with the first beef approval, to Aleph Farms.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/2020/12/01/eat-just-to-sell-lab-grown-meat-in-singapore-after-gaining-world-first-regulatory-approval",
-            "title": "Eat Just to sell lab-grown meat in Singapore after gaining world-first regulatory approval"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "Biotech - Cultured or Artificial Tissue: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Biotech - Cultured or Artificial Tissue",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-026"
-        },
-        {
-          "year": 2019,
-          "statement": "Biotech - Cultured or Artificial Tissue: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Biotech - Cultured or Artificial Tissue",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-001"
-        },
-        {
-          "year": 2020,
-          "statement": "In 2021, once-ridiculed lab-grown meat will make its way onto consumers' plates while accelerating the overhaul of the traditional livestock industry.",
-          "verdict": "faded",
-          "about": {
-            "title": "Cultivated meat",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/trendwatching-2021-020"
-        },
-        {
-          "year": 2022,
-          "statement": "Late in 2020, Singapore approved a local competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a U.S. company to produce cultured chicken nuggets for its residents.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Cultured Meat",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-471"
-        },
-        {
-          "year": 2023,
-          "statement": "In 2020, Singapore approved a competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a US company to produce cultured chicken nuggets for its residents.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Cultured Proteins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-037"
-        },
-        {
-          "year": 2023,
-          "statement": "Present estimates suggest that cultivated meat could provide 0.5 percent of the world’s meat supply by 2030, representing billions of pounds of meat and up to $25 billion in revenue.",
-          "verdict": null,
-          "about": {
-            "title": "Cultivated meat",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-023"
-        },
-        {
-          "year": 2024,
-          "statement": "There is growing interest in cultivated meat, which is produced from animal cells in a lab or biomanufacturing plant, which offers an environmentally friendly (and, let’s face it, animal-friendly) alternative to traditional meat production.",
-          "verdict": null,
-          "about": {
-            "title": "Lab-Grown Meat Is Going Mainstream",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-215"
-        }
-      ]
-    },
-    "tech:cultivated-meat-bioreactor-technology-8ca6518e-ef32-4f46-b1a0-9551a9830136": {
-      "level": 8,
-      "explainer": "cultivated-meat-bioreactors",
-      "explainer_text": {
-        "headline": "Animal cells multiply in a bioreactor and grow into meat without slaughter.",
-        "caption": "In 2024 Israel gave Aleph Farms the first regulatory approval for cultivated beef."
-      },
-      "description": [
-        "Cultivated meat bioreactor technology focuses on producing animal protein from cell cultures within controlled environments, bypassing traditional animal agriculture. Companies are developing proprietary bioreactor designs, optimizing growth media, and employing tissue engineering techniques to create meat products without slaughter. This approach addresses food security, environmental sustainability, and ethical concerns.",
-        "Israel has emerged as a significant hub for this technology, with companies like Aleph Farms, SuperMeat, and Future Meat Technologies. Aleph Farms received the world's first regulatory approval for cultivated beef in 2024, demonstrating a key step towards market readiness. The ongoing development of bioreactor performance modeling and simulation frameworks, as seen in recent research, is crucial for improving yield prediction and optimizing production processes. The cultivation of cells on plant-based scaffolds in single-use bioreactors also represents an area of active development.",
-        "While significant progress has been made, including a substantial reduction in production costs, widespread commercial deployment is still developing. The technology's ability to disrupt the global meat industry hinges on continued scaling, cost reduction, and broader regulatory acceptance. Israel's early-mover advantage in regulatory approval and production scaling positions it to influence global adoption."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1912",
-          "event": "Alexis Carrel kept a piece of chick heart muscle alive in a Petri dish, showing muscle tissue can survive and grow outside the body.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Timeline_of_cellular_agriculture",
-            "title": "Timeline of cellular agriculture"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1931-12",
-          "event": "Winston Churchill's essay 'Fifty Years Hence' proposed growing chicken breast or wing separately 'under a suitable medium' instead of raising whole animals.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://quoteinvestigator.com/2017/01/22/meat/",
-            "title": "We Shall Escape the Absurdity of Growing a Whole Chicken in Order To Eat the Breast or Wing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2002",
-          "event": "Benjaminson, Gilchriest and Lorenz grew goldfish muscle explants in vitro, and the harvested tissue resembled fish fillets.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://stafforini.com/works/benjaminson-2002-vitro-edible-muscle/",
-            "title": "In vitro edible muscle protein production system (MPPS): Stage 1, fish"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2018-12-13",
-          "event": "Aleph Farms announced the first cell-grown minute steak, a thin cut made from cultured cells in its Israeli lab.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.jpost.com/israel-news/israeli-food-tech-start-up-produces-worlds-first-cell-grown-steak-574260",
-            "title": "Israeli food-tech start-up produces world's first cell-grown steak"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-11-20",
-          "event": "SuperMeat opened a test restaurant, The Chicken, in Ness Ziona next to its production facility. Invited diners ate cultured chicken and gave feedback.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.timesofisrael.com/worlds-1st-lab-grown-meat-restaurant-opens-in-tel-aviv-suburb/",
-            "title": "World's 1st lab-grown meat restaurant opens in Tel Aviv suburb"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2020-12-02",
-          "event": "Singapore Food Agency approved Eat Just's bioreactor-grown cultivated chicken for commercial sale, the first approval anywhere. Israel followed on 2024-01-17 with the first beef approval, to Aleph Farms.",
-          "confidence": "high",
-          "source": {
-            "url": "https://techcrunch.com/2020/12/01/eat-just-to-sell-lab-grown-meat-in-singapore-after-gaining-world-first-regulatory-approval",
-            "title": "Eat Just to sell lab-grown meat in Singapore after gaining world-first regulatory approval"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2018,
-          "statement": "Biotech - Cultured or Artificial Tissue: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Biotech - Cultured or Artificial Tissue",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-026"
-        },
-        {
-          "year": 2019,
-          "statement": "Biotech - Cultured or Artificial Tissue: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Biotech - Cultured or Artificial Tissue",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2019-001"
-        },
-        {
-          "year": 2020,
-          "statement": "In 2021, once-ridiculed lab-grown meat will make its way onto consumers' plates while accelerating the overhaul of the traditional livestock industry.",
-          "verdict": "faded",
-          "about": {
-            "title": "Cultivated meat",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/trendwatching-2021-020"
-        },
-        {
-          "year": 2022,
-          "statement": "Late in 2020, Singapore approved a local competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a U.S. company to produce cultured chicken nuggets for its residents.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Cultured Meat",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-471"
-        },
-        {
-          "year": 2023,
-          "statement": "In 2020, Singapore approved a competitor to the slaughterhouse by allowing a bioreactor—a high-tech vat for growing organisms—run by a US company to produce cultured chicken nuggets for its residents.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Cultured Proteins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-037"
-        },
-        {
-          "year": 2023,
-          "statement": "Present estimates suggest that cultivated meat could provide 0.5 percent of the world’s meat supply by 2030, representing billions of pounds of meat and up to $25 billion in revenue.",
-          "verdict": null,
-          "about": {
-            "title": "Cultivated meat",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2023-023"
-        },
-        {
-          "year": 2024,
-          "statement": "There is growing interest in cultivated meat, which is produced from animal cells in a lab or biomanufacturing plant, which offers an environmentally friendly (and, let’s face it, animal-friendly) alternative to traditional meat production.",
-          "verdict": null,
-          "about": {
-            "title": "Lab-Grown Meat Is Going Mainstream",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-215"
         }
       ]
     }
