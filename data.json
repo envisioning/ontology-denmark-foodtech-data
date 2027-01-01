@@ -3403,7 +3403,7 @@
       "added_at": "2026-12-26T00:00:00Z"
     }
   ],
-  "built_at": "2026-12-30T23:07:04.844Z",
+  "built_at": "2026-12-31T09:54:30.744Z",
   "implications": [
     {
       "id": "imp-20261207-efsa-panel-confirms-bovaer-is-safe-for-dairy-cow",
@@ -3490,7 +3490,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "21st.Bio's BLG Essential+ dossier is a bellwether test of whether EFSA can clear Europe's first precision-fermented dairy protein and keep biomanufacturing investment in Denmark.",
-      "belief_delta": "Previously assumed Danish precision-fermentation firms would commercialize only in the US; 21st.Bio's EU BLG dossier forces EFSA's first live test on precision-fermented dairy protein.",
+      "belief_delta": "21st.Bio's EU BLG dossier forces EFSA's first live test on precision-fermented dairy protein.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3507,7 +3507,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Deploying €95M into high-margin whey protein fractionation locks in Arla's structural advantage in sports and medical nutrition as functional dairy outpaces commodity milk.",
-      "belief_delta": "Previously expected post-DMK merger integration to absorb Arla's capital; approving €95M for specialty whey fractionation confirms functional nutrition is Arla's primary profit driver.",
+      "belief_delta": "Arla puts €95 million into specialty whey protein in Wales, one of the largest investments its ingredients business has made.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3540,7 +3540,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Increasing milk-price rewards by one-third per climate point gives Danish dairy farmers a direct cash bridge to adopt methane reducers and biogas ahead of the 2030 carbon tax.",
-      "belief_delta": "Previously treated the 2030 livestock carbon tax primarily as a punitive compliance cost; Arla's +33% FarmAhead payout expansion turns low-carbon milk into an immediate farm cash incentive.",
+      "belief_delta": "Arla's +33% FarmAhead payout expansion turns low-carbon milk into an immediate farm cash incentive.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3591,7 +3591,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Expanding food-engineering graduate capacity in Jutland strengthens the technical talent pipeline for Arla, Danish Crown, MATR Foods, and regional biosolutions scale-ups.",
-      "belief_delta": "Previously viewed Danish foodtech talent as concentrated in Copenhagen/Lyngby; Aarhus University's new 2027 MSc builds a dedicated biosolutions engineering pipeline in Jutland.",
+      "belief_delta": "Aarhus University's new 2027 MSc builds a dedicated biosolutions engineering pipeline in Jutland.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3640,7 +3640,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Abrupt CEO turnover underscores execution pressure inside Denmark's largest meat cooperative as it navigates tight slaughter margins and 2030 climate compliance.",
-      "belief_delta": "Previously assumed Danish Crown's DKK 500M restructuring was proceeding on a steady multi-year track; the abrupt CEO exit signals acute execution urgency on slaughter margins.",
+      "belief_delta": "The abrupt CEO exit signals acute execution urgency on slaughter margins.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3767,7 +3767,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Aarhus University, the University of Copenhagen and DTU can cite their research strength when seeking EU Biotech Act II co-funding, but need steady public funding for technical plant-based research to sustain it.",
-      "belief_delta": "Previously assumed the US led alternative-protein research funding; the four Nordic countries together surpassing it, with nonprofit funding included, gives Denmark strong leverage to shape EU Biotech Act II co-funding.",
+      "belief_delta": "The Nordic countries together now invest more in alternative-protein research than the US, nonprofit funding included. That helps Denmark in talks on EU Biotech Act II.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3818,7 +3818,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Unibio must answer how to finance large methane protein plants, as a cited estimate puts a 100,000-ton facility at around US$350 million.",
-      "belief_delta": "Previously assumed gas-fermentation single-cell protein could scale via venture equity alone; a plant capex estimate of around $350M suggests sovereign or green-debt partnerships may be needed.",
+      "belief_delta": "A plant capex estimate of around $350M suggests sovereign or green-debt partnerships may be needed.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3852,7 +3852,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "9% organic growth in Food & Health Biosolutions shows global food processors are paying up for Danish enzymes and cultures that improve yield, shelf-life, and clean-label texture.",
-      "belief_delta": "Previously questioned post-merger growth durability after combining Novozymes and Chr. Hansen; 9% Food & Health organic growth at 37.9% EBITDA proves pricing power in enzymes and cultures.",
+      "belief_delta": "Food & Health grew 9% organically, faster than Novonesis as a whole at 7%.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3900,7 +3900,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "The extraordinary DKK 150M Finance Act top-up addresses 3.5x grant oversubscription and accelerates Danish fruit, vegetable, and plant-protein supply chains in 2027.",
-      "belief_delta": "Previously viewed Plantefonden as a modest niche grant pool; 3.5x oversubscription and an extraordinary DKK 150M top-up prove commercial demand for Danish plant-based supply chains is outstripping capital.",
+      "belief_delta": "Projects asked for 3.5 times the money that was available, and Denmark adds DKK 150 million for 2027.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3932,7 +3932,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "An ancient technique that can improve the bland taste of faba beans could help Danish plant-based and hybrid food brands sell more foods made with this climate-friendly protein.",
-      "belief_delta": "Previously assumed Nordic plant-protein brands had to rely on imported soy or pea protein; improving the bland taste of faba beans could open up a nitrogen-fixing domestic crop base.",
+      "belief_delta": "Improving the bland taste of faba beans could open up a nitrogen-fixing domestic crop base.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -3945,7 +3945,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:denmark-foodtech",
-    "checked_at": "2026-12-30T23:07:04.789Z",
+    "checked_at": "2026-12-31T09:54:30.687Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4070,6 +4070,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -4146,6 +4148,8 @@
         "caption": "Lenders can find exposed assets, such as mortgages facing sea-level rise or borrowers facing carbon tax liabilities."
       },
       "description": [
+        "It works in real use, and it is in mainstream use: 40% of significant Eurozone banks supervised by the ECB.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A climate risk engine locates each asset and compares it with hazard maps and locally detailed climate models for floods, wildfires and heat. It also applies scenarios for carbon pricing and technology change, using company emissions data. The results include property damage estimates, adjusted credit spreads and the value at risk in a portfolio.",
         "Banks, insurers and asset managers can use these estimates to find exposed holdings, such as mortgages on coasts threatened by rising seas. The built-in limit is deep uncertainty: rare, extreme events decades ahead cannot be predicted precisely."
       ],
@@ -4230,6 +4234,8 @@
         "caption": "It weighs cost, time and emissions together, so a disruption such as port congestion can send a shipment a different way."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The solver takes in carrier capacity, delivery windows, customs, fuel costs and carbon intensity. Its algorithms compare many combinations of road, rail, sea and air legs and pick routes that balance cost, time and emissions. Live data from vehicle positioning, ports and weather services lets it replan a shipment while it is under way.",
         "Shippers and logistics planners can use it to find routes that planning one transport mode at a time misses. A disruption such as port congestion or a strike can then send cargo a different way."
       ],
@@ -4316,6 +4322,9 @@
         "caption": "Models screen mutations for stability before lab testing, with early promise in tobacco and higher crop yields still the goal."
       },
       "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Protein folding models, graph neural networks and quantum chemistry solvers screen possible mutations in enzymes such as Rubisco, which captures carbon dioxide during photosynthesis. The models predict which variants stay stable and work better. Researchers then build the chosen designs and test them in the lab or in plants.",
         "The aim is crops that grow more on the same farmland, by searching far more variants than lab work alone can test. Its limit lies in how mutations interact: changes that help on their own often fail when combined, and models predict such combinations poorly."
       ],
@@ -4392,6 +4401,8 @@
         "caption": "Breeders use the estimates to choose crosses, shortening selection cycles while aiming to keep genetic diversity."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "A genomic selection model learns from two kinds of records: DNA markers read from plants, and the traits those plants showed in breeding nurseries. Given the DNA of a new plant, it estimates that plant's value as a parent for traits such as disease resistance or drought tolerance.",
         "Breeders use the estimates to plan crosses and combine several wanted traits in fewer years than traditional selection needs. The estimates can also help them keep genetic diversity in a crop while they improve it."
       ],
@@ -4476,6 +4487,8 @@
         "caption": "Teams can test failures and adjustments without risk to equipment, and schedule repairs during planned downtime."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 29% of global manufacturing companies.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "An industrial digital twin combines live sensor readings, such as temperature, vibration and pressure, with operating history. Physics-based simulation and machine learning turn these inputs into predictions about the real asset. Recommendations then flow back to operators, so data moves in both directions between the plant and its model.",
         "Operators use the twin to try new layouts, process changes and failure scenarios without risking real machinery. Its predictions also let them schedule repairs during planned downtime instead of after a breakdown."
       ],
@@ -4592,8 +4605,10 @@
         "caption": "Drain water and plant transpiration return to one sump, so very little water leaves the building."
       },
       "description": [
-        "Plants sit in stacked, sometimes moving, trays under LED lamps tuned to specific wavelengths, while sensors control the growing conditions. Drain water and moisture given off by the leaves collect in a sump and return to the roots. A digester breaks down crop residues without oxygen into biogas, which supplies energy to the farm.",
-        "Such farms grow food year-round in cities and places short of arable land, using far less water than field farming. Lamps replace sunlight, so lighting and climate control need much energy, and crop waste supplies only part of it."
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
+        "In a circular vertical farm, plants sit in stacked trays under LED lamps tuned to specific wavelengths, while sensors control the growing conditions. Drain water carrying unused nutrients, along with moisture recovered from the air, returns to the roots. A digester breaks down crop residues without oxygen into biogas, which helps power the farm.",
+        "The aim is to grow food year-round in cities or where arable land is scarce, with far less water than field farming. Because lamps replace sunlight, lighting and climate control need much energy, and crop waste can supply only part of it."
       ],
       "history": [
         {
@@ -4693,6 +4708,8 @@
     "tech:biological-nitrogen-fixation-inoculants-e3ffe3a3-d731-4c19-9ea9-5a56d04d766a": {
       "level": 9,
       "description": [
+        "It is fully proven, and it is the standard choice: 85% of Brazilian soybean cultivated area.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "An inoculant delivers a selected strain of rhizobia in peat, liquid or freeze-dried form, usually on the seed at sowing. The bacteria settle in nodules on the legume's roots. There they convert nitrogen from the air into compounds the plant can use, and the plant feeds them in return.",
         "Inoculation can replace much of the mineral nitrogen fertilizer a legume crop would otherwise need. Its limit is the partnership itself: each strain must match its legume, and cereals such as maize and wheat do not form these nodules."
       ],
@@ -4747,6 +4764,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -4823,6 +4842,8 @@
         "caption": "It can adapt to new defect types without explicit reprogramming, and it records where defects occur."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Cameras with dedicated lighting photograph items on production lines, at packing stations or in warehouses. A neural network, trained on labeled images of good and faulty products, judges each picture as the item passes. It learns to separate acceptable variation from real flaws, so nobody has to write a rule for every defect type.",
         "Such inspection is meant to check every item rather than a sample. Its records show where and how often defects occur, which helps trace their causes and spot a process that is starting to drift."
       ],
@@ -4889,6 +4910,9 @@
         "caption": "Teams can rank constructs on the computer before they start costly greenhouse experiments."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A design platform feeds genetic and other biological data into AI models, which simulate chemical pathways inside cells and propose genetic changes. For gene editing, the software designs the CRISPR guide sequences that direct each cut and predicts unintended effects elsewhere in the genome. Robots can then test the chosen designs in the lab.",
         "The aim is crops that better withstand drought or hold more nutrients, and microbes that supply nitrogen from the air. Ranking designs on a computer narrows the choice before costly greenhouse experiments begin."
       ],
@@ -4933,6 +4957,8 @@
         "caption": "Teams can test failures and adjustments without risk to equipment, and schedule repairs during planned downtime."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use: 29% of global manufacturing companies.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "An industrial digital twin combines live sensor readings, such as temperature, vibration and pressure, with operating history. Physics-based simulation and machine learning turn these inputs into predictions about the real asset. Recommendations then flow back to operators, so data moves in both directions between the plant and its model.",
         "Operators use the twin to try new layouts, process changes and failure scenarios without risking real machinery. Its predictions also let them schedule repairs during planned downtime instead of after a breakdown."
       ],
@@ -5044,6 +5070,8 @@
     "tech:methane-reducing-feed-additives-d858fc85-961f-46bb-b762-d45f2d0ef0b1": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Microbes in the rumen, the first stomach, produce methane as they break down feed, and the animal releases it mostly by burping. The additives go into the ration and interfere with this process. One compound, 3-nitrooxypropanol, blocks an enzyme that forms methane. Red seaweed of the genus Asparagopsis, which contains bromoform, offers another route.",
         "These additives aim to cut a major source of farm greenhouse gas without shrinking the herd. Because they work through feed, grazing animals are harder to dose than animals given a prepared ration."
       ],
@@ -5068,6 +5096,8 @@
         "caption": "In irrigation, water goes where the soil data shows a need, which can reduce resource use."
       },
       "description": [
+        "It works in real use, and it is in mainstream use in the United States: 27% of all U.S. farms and ranches.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Soil probes read moisture, while drones and satellites image the crops. Collars, ear tags and stomach boluses track each animal's activity, temperature or rumination, its cycle of chewing cud. Radio or satellite links send these readings to software, which flags dry ground, stressed plants or an animal departing from its normal pattern.",
         "Farmers use the results to put water or spray only where needed and to catch illness before visible signs, instead of treating a whole field or herd alike. Field sensors and wearables are limited by battery life and need a working link to report."
       ],
@@ -5184,6 +5214,8 @@
         "caption": "Digital verification opens carbon markets to farmers, though carbon below ground is still hard to measure accurately."
       },
       "description": [
+        "It works in real use, and early adopters use it in the United States: 10.5% of U.S. cropland area.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "Plants turn sunlight and carbon dioxide into carbohydrates and pass some to soil microbes through their roots and dead material. Microbial carbon, fungal threads and roots then bind soil particles into small clumps. Organic matter enclosed in these clumps is harder for microbes to reach, so it decomposes more slowly.",
         "The aim is to store carbon, support biodiversity and reduce spending on farm inputs, instead of drawing down the soil year after year. Stored carbon is fragile: a single tillage pass can trigger microbial activity that releases it again."
       ],
@@ -5300,6 +5332,9 @@
         "caption": "Growers can adjust cover crops, nutrient application or grazing rotations based on live soil biology."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Soil health sensors use electrochemical probes, tiny fluid-handling cartridges or chip-sized DNA sequencers in the root zone. They record signals such as microbial activity, nitrogen release, carbon flow, moisture and salinity. Wireless gateways send the readings to software that helps interpret them.",
         "Growers use the readings to adjust cover crops, fertilizer or grazing as the soil changes, instead of relying on seasonal lab tests. The limit is calibration: soils differ in texture and type, so a sensor tuned on one may misread another."
       ],
@@ -5376,6 +5411,8 @@
         "caption": "It can adapt to new defect types without explicit reprogramming, and it records where defects occur."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Cameras with dedicated lighting photograph items on production lines, at packing stations or in warehouses. A neural network, trained on labeled images of good and faulty products, judges each picture as the item passes. It learns to separate acceptable variation from real flaws, so nobody has to write a rule for every defect type.",
         "Such inspection is meant to check every item rather than a sample. Its records show where and how often defects occur, which helps trace their causes and spot a process that is starting to drift."
       ],
@@ -5442,6 +5479,8 @@
         "caption": "The molecule is filtered out of the tank and purified, so a dairy or egg protein comes without the animal."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction.",
         "Precision fermentation starts by engineering a bacterium, yeast or fungus so that it makes one chosen molecule from sugar. The microbes grow in a tank called a bioreactor, which controls temperature, acidity, nutrients and oxygen. Filtering and other purification steps then separate the molecule from the microbes and the liquid.",
         "The method supplies ingredients such as dairy and egg proteins without the animal, and drugs such as insulin. Traditional fermentation relies on what microbes do naturally, while this method redesigns their chemistry around a single product."
       ],
@@ -5578,6 +5617,8 @@
         "caption": "The molecule is filtered out of the tank and purified, so a dairy or egg protein comes without the animal."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction.",
         "Precision fermentation starts by engineering a bacterium, yeast or fungus so that it makes one chosen molecule from sugar. The microbes grow in a tank called a bioreactor, which controls temperature, acidity, nutrients and oxygen. Filtering and other purification steps then separate the molecule from the microbes and the liquid.",
         "The method supplies ingredients such as dairy and egg proteins without the animal, and drugs such as insulin. Traditional fermentation relies on what microbes do naturally, while this method redesigns their chemistry around a single product."
       ],
@@ -5714,6 +5755,8 @@
         "caption": "This suits made-to-order production, though validation so far is largely in labs and simulations."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Orchestration agents read equipment specifications and live machine data, such as sensor readings and workstation status. Each agent can stand for a work order or a resource, and the agents divide up the work between them. They send processing and transport commands to the controllers of machines and material-handling equipment. Those controllers run the actions and report the results back, which updates the agents' picture of the factory.",
         "The job is to replan production as orders and conditions change, which suits made-to-order manufacturing with many product variants. Unlike conventional control logic alone, the agents choose which actions to call and in what order."
       ],
@@ -5772,6 +5815,182 @@
         }
       ]
     },
+    "tech:self-optimizing-production-lines-a5f1463b-985f-437d-a7f9-c062b109cbe9": {
+      "level": 6,
+      "explainer": "self-optimizing-production-lines",
+      "explainer_text": {
+        "headline": "The line measures its own work and uses AI to retune itself as conditions change.",
+        "caption": "Drift such as equipment wear can be corrected without human oversight, which limits the losses of a fixed setting."
+      },
+      "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage: 201 lighthouse sites.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Sensors along a self-optimizing line record vibration, temperature, material flow, energy use and product quality. Machine learning models search this data for drift and small inefficiencies, such as a slow robotic arm. A closed control loop then changes the settings, measures the result and learns from it.",
+        "The aim is to limit waste when material varies, equipment wears or demand shifts, whereas a conventional line keeps the settings chosen at setup. The limit is that automated adjustments need guardrails, human override and engineering checks."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1950-06-24",
+          "event": "Draper and Li filed a US patent for a control system that continually adjusts an input, for example the air-fuel ratio of an engine, to hold a measured output such as torque at its maximum. This is the optimalizing (self-optimizing) control principle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2628606",
+            "title": "US2628606 Control system"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1987-11",
+          "event": "Chou H. Li filed a US patent (priority 1987-11-16, granted 1992-01-07) for a self-optimizing method and machine. It plans statistically designed experiments on control variables and learns knowledge bases from them. The main example is a self-optimizing furnace for iron-base alloys.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US5079690A/en",
+            "title": "US5079690A - Self-optimizing method and machine"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-04",
+          "event": "Chiang et al. published a neural-network adaptive control with optimization system for end milling. One network learns the process, and another computes on-line the cutting parameters that maximize removal rate. End-milling experiments confirmed it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ir.lib.nycu.edu.tw/handle/11536/1991?locale=en",
+            "title": "Adaptive-Control Optimization in End Milling Using Neural Networks (Int. J. Machine Tools & Manufacture 35(4), 1995)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2012-03",
+          "event": "EU FP7 project LEARNFORM (2009-04 to 2012-03, Fraunhofer) built a self-learning deep-drawing prototype. Sensor-equipped tools fed a supervisory controller that adjusts set points on the IWU demonstrator press. The partners tested the algorithms on two work pieces.",
+          "confidence": "low",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/228346/reporting",
+            "title": "Final Report Summary - LEARNFORM (Self-learning sheet metal forming system)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2013-01",
+          "event": "The EU FP7 SELF-LEARNING project (2009-11 to 2013-01) built a context extractor, an adapter that changes control parameters and maintenance plans, and a self-learning module. It was deployed to three solutions and tested by users in three industrial application cases. The partners are not named.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/228857/reporting",
+            "title": "Final Report Summary - SELF-LEARNING (Reliable Self-Learning Production Systems Based on Context Aware Services)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-04",
+          "event": "EU FP7 project IFaCOM (2011-11 to 2015-04, coordinated by NTNU) developed a self-optimization method that outputs process parameter adjustments. Partners demonstrated it in end-user cases, among them a turbine rear frame assembly demonstrator at GKN Aerospace Norway.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/285489/reporting",
+            "title": "Final Report Summary - IFACOM (Intelligent Fault Correction and self Optimizing Manufacturing systems)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Self-learning, reconfigurable robots will drive automation of physical processes beyond routine activities to include less predictable ones",
+          "verdict": "faded",
+          "about": {
+            "title": "Process automation and virtualization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2021-001"
+        },
+        {
+          "year": 2024,
+          "statement": "To tap into AI’s potential, leading companies like Foxconn and NVIDIA are collaborating to build a new generation of data centers purpose-built for AI workloads.",
+          "verdict": null,
+          "about": {
+            "title": "Manufacturing Intelligence",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-447"
+        }
+      ]
+    },
+    "tech:cold-chain-route-optimization-103c26bf-77ea-46c6-acc6-68e137052cae": {
+      "level": 7,
+      "explainer": "cold-chain-route-optimization",
+      "explainer_text": {
+        "headline": "The route changes in transit when heat threatens the cargo, even if the new way is longer.",
+        "caption": "The plan has to balance cargo temperature, delivery time and refrigeration energy, and a gain in one can cost another."
+      },
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "The routing software reads sensors that track the temperature of the cargo during a trip. It combines these readings with the outside temperature and the thermal properties of the goods. It then plans a route and revises it in transit, sometimes choosing a longer way when heat threatens the load.",
+        "The job is to deliver perishables in good condition, where ordinary route planning seeks mainly a short or fast trip. Its goals pull against each other, so better temperature control can take more time or energy."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2007-05",
+          "event": "Hsu, Hung and Li publish a stochastic VRP with time windows for perishable food that includes time-varying temperature and energy cost, with algorithms and computational results.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ir.lib.nycu.edu.tw/handle/11536/10816",
+            "title": "Vehicle routing problem with time-windows for perishable food delivery"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-12-21",
+          "event": "The Cool Routing system for refrigerated electric-vehicle delivery routes is trialled in real home deliveries from a Consum store in central Valencia, operated by CADE Logistics.",
+          "confidence": "high",
+          "source": {
+            "url": "https://itene.com/actualidad/pruebas-optimizar-reparto-mercancias-vehiculos-electricos/",
+            "title": "Consum colabora en pruebas para optimizar el reparto de mercancías con vehículos eléctricos"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cold chains are temperaturecontrolled supply chains—critical for goods such as medications, produce, and frozen foods.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Rethinking the Cold Chain",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-367"
+        },
+        {
+          "year": 2022,
+          "statement": "From groceries to vaccines and gene therapies, the cold chain is becoming a larger part of our everyday supply chain.",
+          "verdict": "faded",
+          "about": {
+            "title": "Rethinking the Cold Chain",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-360"
+        },
+        {
+          "year": 2024,
+          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
+        },
+        {
+          "year": 2025,
+          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
+        }
+      ]
+    },
     "tech:mass-customization-platforms-1da91a63-8e7b-404b-b130-04b0ce8c892e": {
       "level": 7,
       "explainer": "mass-customization-platforms",
@@ -5780,6 +5999,8 @@
         "caption": "Garments are made only after the order is placed, which reduces sizing guesswork and the need for large inventories."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "A mass customization platform starts with one customer's data, such as body measurements, fit preferences or style choices. Digital design tools turn that data into a unique design or garment pattern. Automated cutting, 3D printing and modular robotic cells then make the item, while planning software schedules machines, moves material and checks quality.",
         "The approach suits goods where fit or taste differs between people, such as clothing, footwear and medical devices. Each item is made after its order arrives, instead of being stocked in a set of standard sizes."
       ],
@@ -5877,178 +6098,26 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-374"
         }
       ]
-    },
-    "tech:self-optimizing-production-lines-a5f1463b-985f-437d-a7f9-c062b109cbe9": {
-      "level": 6,
-      "explainer": "self-optimizing-production-lines",
-      "explainer_text": {
-        "headline": "The line measures its own work and uses AI to retune itself as conditions change.",
-        "caption": "Drift such as equipment wear can be corrected without human oversight, which limits the losses of a fixed setting."
+    }
+  },
+  "compare_finding": {
+    "text": "Farming in Brazil emits more greenhouse gas than in 2015, in the Netherlands and Denmark less.",
+    "line": "Greenhouse gases from farming",
+    "since": 2015,
+    "share": false,
+    "maps": {
+      "netherlands-foodtech": {
+        "from": 19.17,
+        "to": 17.73
       },
-      "description": [
-        "Sensors along a self-optimizing line record vibration, temperature, material flow, energy use and product quality. Machine learning models search this data for drift and small inefficiencies, such as a slow robotic arm. A closed control loop then changes the settings, measures the result and learns from it.",
-        "The aim is to limit waste when material varies, equipment wears or demand shifts, whereas a conventional line keeps the settings chosen at setup. The limit is that automated adjustments need guardrails, human override and engineering checks."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1950-06-24",
-          "event": "Draper and Li filed a US patent for a control system that continually adjusts an input, for example the air-fuel ratio of an engine, to hold a measured output such as torque at its maximum. This is the optimalizing (self-optimizing) control principle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US2628606",
-            "title": "US2628606 Control system"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1987-11",
-          "event": "Chou H. Li filed a US patent (priority 1987-11-16, granted 1992-01-07) for a self-optimizing method and machine. It plans statistically designed experiments on control variables and learns knowledge bases from them. The main example is a self-optimizing furnace for iron-base alloys.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US5079690A/en",
-            "title": "US5079690A - Self-optimizing method and machine"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-04",
-          "event": "Chiang et al. published a neural-network adaptive control with optimization system for end milling. One network learns the process, and another computes on-line the cutting parameters that maximize removal rate. End-milling experiments confirmed it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ir.lib.nycu.edu.tw/handle/11536/1991?locale=en",
-            "title": "Adaptive-Control Optimization in End Milling Using Neural Networks (Int. J. Machine Tools & Manufacture 35(4), 1995)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2012-03",
-          "event": "EU FP7 project LEARNFORM (2009-04 to 2012-03, Fraunhofer) built a self-learning deep-drawing prototype. Sensor-equipped tools fed a supervisory controller that adjusts set points on the IWU demonstrator press. The partners tested the algorithms on two work pieces.",
-          "confidence": "low",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/228346/reporting",
-            "title": "Final Report Summary - LEARNFORM (Self-learning sheet metal forming system)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2013-01",
-          "event": "The EU FP7 SELF-LEARNING project (2009-11 to 2013-01) built a context extractor, an adapter that changes control parameters and maintenance plans, and a self-learning module. It was deployed to three solutions and tested by users in three industrial application cases. The partners are not named.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/228857/reporting",
-            "title": "Final Report Summary - SELF-LEARNING (Reliable Self-Learning Production Systems Based on Context Aware Services)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2015-04",
-          "event": "EU FP7 project IFaCOM (2011-11 to 2015-04, coordinated by NTNU) developed a self-optimization method that outputs process parameter adjustments. Partners demonstrated it in end-user cases, among them a turbine rear frame assembly demonstrator at GKN Aerospace Norway.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/285489/reporting",
-            "title": "Final Report Summary - IFACOM (Intelligent Fault Correction and self Optimizing Manufacturing systems)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Self-learning, reconfigurable robots will drive automation of physical processes beyond routine activities to include less predictable ones",
-          "verdict": "faded",
-          "about": {
-            "title": "Process automation and virtualization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2021-001"
-        },
-        {
-          "year": 2024,
-          "statement": "To tap into AI’s potential, leading companies like Foxconn and NVIDIA are collaborating to build a new generation of data centers purpose-built for AI workloads.",
-          "verdict": null,
-          "about": {
-            "title": "Manufacturing Intelligence",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-447"
-        }
-      ]
-    },
-    "tech:cold-chain-route-optimization-103c26bf-77ea-46c6-acc6-68e137052cae": {
-      "level": 7,
-      "explainer": "cold-chain-route-optimization",
-      "explainer_text": {
-        "headline": "The route changes in transit when heat threatens the cargo, even if the new way is longer.",
-        "caption": "The plan has to balance cargo temperature, delivery time and refrigeration energy, and a gain in one can cost another."
+      "denmark-foodtech": {
+        "from": 12.78,
+        "to": 11.35
       },
-      "description": [
-        "The routing software reads sensors that track the temperature of the cargo during a trip. It combines these readings with the outside temperature and the thermal properties of the goods. It then plans a route and revises it in transit, sometimes choosing a longer way when heat threatens the load.",
-        "The job is to deliver perishables in good condition, where ordinary route planning seeks mainly a short or fast trip. Its goals pull against each other, so better temperature control can take more time or energy."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2007-05",
-          "event": "Hsu, Hung and Li publish a stochastic VRP with time windows for perishable food that includes time-varying temperature and energy cost, with algorithms and computational results.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ir.lib.nycu.edu.tw/handle/11536/10816",
-            "title": "Vehicle routing problem with time-windows for perishable food delivery"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-12-21",
-          "event": "The Cool Routing system for refrigerated electric-vehicle delivery routes is trialled in real home deliveries from a Consum store in central Valencia, operated by CADE Logistics.",
-          "confidence": "high",
-          "source": {
-            "url": "https://itene.com/actualidad/pruebas-optimizar-reparto-mercancias-vehiculos-electricos/",
-            "title": "Consum colabora en pruebas para optimizar el reparto de mercancías con vehículos eléctricos"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cold chains are temperaturecontrolled supply chains—critical for goods such as medications, produce, and frozen foods.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Rethinking the Cold Chain",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-367"
-        },
-        {
-          "year": 2022,
-          "statement": "From groceries to vaccines and gene therapies, the cold chain is becoming a larger part of our everyday supply chain.",
-          "verdict": "faded",
-          "about": {
-            "title": "Rethinking the Cold Chain",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-360"
-        },
-        {
-          "year": 2024,
-          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
-        },
-        {
-          "year": 2025,
-          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
-        }
-      ]
+      "brazil-foodtech": {
+        "from": 551.91,
+        "to": 626.71
+      }
     }
   }
 }
