@@ -704,7 +704,173 @@
         ]
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "node-novonesis",
+        "kind": "offered_by",
+        "from": "node-off-biosolutions-enzymes"
+      },
+      {
+        "to": "node-cap-industrial-fermentation",
+        "kind": "made_with",
+        "from": "node-off-biosolutions-enzymes"
+      },
+      {
+        "to": "node-cust-eu-food-processors",
+        "kind": "serves",
+        "from": "node-off-biosolutions-enzymes"
+      },
+      {
+        "to": "node-chan-export-corridors",
+        "kind": "sells_through",
+        "from": "node-off-biosolutions-enzymes"
+      },
+      {
+        "to": "node-arla-foods",
+        "kind": "offered_by",
+        "from": "node-off-functional-dairy-organic"
+      },
+      {
+        "to": "node-cap-dairy-protein-fractionation",
+        "kind": "made_with",
+        "from": "node-off-functional-dairy-organic"
+      },
+      {
+        "to": "node-cust-eu-food-processors",
+        "kind": "serves",
+        "from": "node-off-functional-dairy-organic"
+      },
+      {
+        "to": "node-cust-danish-retail-foodservice",
+        "kind": "serves",
+        "from": "node-off-functional-dairy-organic"
+      },
+      {
+        "to": "node-chan-export-corridors",
+        "kind": "sells_through",
+        "from": "node-off-functional-dairy-organic"
+      },
+      {
+        "to": "node-cap-plant-fungal-formulation",
+        "kind": "made_with",
+        "from": "node-off-plant-fermented-foods"
+      },
+      {
+        "to": "node-cust-danish-retail-foodservice",
+        "kind": "serves",
+        "from": "node-off-plant-fermented-foods"
+      },
+      {
+        "to": "node-stiesdal-skyclean",
+        "kind": "offered_by",
+        "from": "node-off-biomethane-biochar-cdr"
+      },
+      {
+        "to": "node-cap-methane-biogas-pyrolysis",
+        "kind": "made_with",
+        "from": "node-off-biomethane-biochar-cdr"
+      },
+      {
+        "to": "node-novonesis",
+        "kind": "delivers_with",
+        "from": "node-cap-industrial-fermentation"
+      },
+      {
+        "to": "node-dtu-bright",
+        "kind": "delivers_with",
+        "from": "node-cap-industrial-fermentation"
+      },
+      {
+        "to": "node-foss-analytical",
+        "kind": "delivers_with",
+        "from": "node-cap-food-analytics-automation"
+      },
+      {
+        "to": "node-proc-farm-carbon-accounting",
+        "kind": "affects",
+        "from": "node-ctx-green-tripartite-co2-tax"
+      },
+      {
+        "to": "node-res-danish-farmland-peatlands",
+        "kind": "affects",
+        "from": "node-ctx-green-tripartite-co2-tax"
+      },
+      {
+        "to": "node-proc-local-tripartite-conversion",
+        "kind": "affects",
+        "from": "node-ctx-green-tripartite-co2-tax"
+      },
+      {
+        "to": "node-proc-novel-food-scaleup",
+        "kind": "affects",
+        "from": "node-ctx-eu-biotech-efsa-regime"
+      },
+      {
+        "to": "node-res-fermhub-pilot-plants",
+        "kind": "uses",
+        "from": "node-proc-novel-food-scaleup"
+      },
+      {
+        "to": "node-efsa",
+        "kind": "constrained_by",
+        "from": "node-proc-novel-food-scaleup"
+      },
+      {
+        "to": "node-off-biosolutions-enzymes",
+        "kind": "regulates",
+        "from": "node-efsa"
+      },
+      {
+        "to": "node-aarhus-food",
+        "kind": "delivers_with",
+        "from": "node-proc-farm-carbon-accounting"
+      },
+      {
+        "to": "node-arla-foods",
+        "kind": "delivers_with",
+        "from": "node-proc-farm-carbon-accounting"
+      },
+      {
+        "to": "node-proc-local-tripartite-conversion",
+        "kind": "coordinates",
+        "from": "node-ministry-green-tripartite"
+      },
+      {
+        "to": "node-off-plant-fermented-foods",
+        "kind": "funds",
+        "from": "node-plantefonden"
+      },
+      {
+        "to": "node-cap-methane-biogas-pyrolysis",
+        "kind": "regulates",
+        "from": "node-fvst"
+      },
+      {
+        "to": "node-ministry-green-tripartite",
+        "kind": "linked_to",
+        "from": "node-lf-council"
+      },
+      {
+        "to": "node-ucph-food",
+        "kind": "delivers_with",
+        "from": "node-res-food-talent-pipeline"
+      },
+      {
+        "to": "node-dtu-bright",
+        "kind": "delivers_with",
+        "from": "node-res-food-talent-pipeline"
+      },
+      {
+        "to": "node-aarhus-food",
+        "kind": "delivers_with",
+        "from": "node-res-food-talent-pipeline"
+      },
+      {
+        "to": "node-plantefonden",
+        "kind": "delivers_with",
+        "from": "node-res-biotech-capital"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -2099,7 +2265,7 @@
       "canonical_title": "Regenerative Agriculture at Scale",
       "canonical_summary": "Farming systems restoring soil health, sequestering carbon, and enhancing biodiversity",
       "collection_label": null,
-      "metric1": 8,
+      "metric1": 9,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:soil-health-sensors-microbiome-monitors-5ef5cd9d-35b6-41e5-ad47-bb9bf28efae5",
@@ -3403,7 +3569,7 @@
       "added_at": "2026-12-26T00:00:00Z"
     }
   ],
-  "built_at": "2026-12-31T09:54:30.744Z",
+  "built_at": "2027-01-01T13:20:10.592Z",
   "implications": [
     {
       "id": "imp-20261207-efsa-panel-confirms-bovaer-is-safe-for-dairy-cow",
@@ -3945,7 +4111,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:denmark-foodtech",
-    "checked_at": "2026-12-31T09:54:30.687Z",
+    "checked_at": "2027-01-01T13:20:10.542Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4195,33 +4361,13 @@
           }
         },
         {
-          "level": 5,
-          "reached_on": "2018-04",
-          "event": "Sixteen banks piloted scenario-based assessment of transition risk in their corporate loan portfolios in the UNEP FI TCFD banking programme with Oliver Wyman and Mercer.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.unepfi.org/industries/banking/extending-our-horizons/",
-            "title": "Outputs of a working group of 16 banks piloting the TCFD Recommendations (Extending Our Horizons)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-05-08",
-          "event": "The California Department of Insurance published a climate stress test and scenario analysis of insurers' fossil-fuel investments, run by 2° Investing Initiative on the portfolios of insurers operating in the state.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.insurancejournal.com/news/west/2018/05/08/488649.htm",
-            "title": "California Commissioner Ran a Climate Change 'Stress Test' on Insurers"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2018-07-18",
-          "event": "Carbon Delta won a UNEP FI contract to supply an online investor tool built on its Climate Value-at-Risk platform, which it already offered to investors.",
+          "reached_on": "2017",
+          "event": "Carbon Delta launched its product in the second quarter of 2017, according to the company's own investor pitch deck, which also reports revenue from large clients for its Climate Value-at-Risk business.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.greaterzuricharea.com/en/news/carbon-delta-wins-major-un-contract",
-            "title": "Carbon Delta wins major UN contract"
+            "url": "https://www.slideshare.net/bollag/pitch-1-126552404",
+            "title": "Pitch 1 (Carbon Delta investor pitch deck)"
           }
         }
       ]
@@ -4252,12 +4398,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1986-06",
-          "event": "Crainic and Rousseau published a multicommodity, multimode freight network optimization framework, solved by decomposition and column generation, with experimental results on a rail application.",
+          "reached_on": "1968-09",
+          "event": "Roberts, Kresge and Meyer of the Harvard Transport Research Program reported a computer model that routed commodities over a multimodal transport network along minimum perceived-cost paths, applied to Colombia.",
           "confidence": "medium",
           "source": {
-            "url": "https://ideas.repec.org/a/eee/transb/v20y1986i3p225-242.html",
-            "title": "Multicommodity, multimode freight transportation: A general modeling and algorithmic framework for the service network design problem"
+            "url": "https://documents1.worldbank.org/curated/en/239341468741362674/txt/multi0page.txt",
+            "title": "Transport Network Model (World Bank Economics Department Working Paper No. 61, based on Chapter 4 of the Harvard report of September 1968)"
           }
         },
         {
@@ -4501,16 +4647,6 @@
           "source": {
             "url": "https://ntrs.nasa.gov/citations/20120008178",
             "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2014",
-          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1155/2014/439278",
-            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
           }
         },
         {
@@ -4974,16 +5110,6 @@
           }
         },
         {
-          "level": 3,
-          "reached_on": "2014",
-          "event": "Cornell and NASA Langley built a model of each test specimen's as-manufactured geometry to predict which of two crack paths that specimen would take, using specimens from the 2012 Sandia Fracture Challenge.",
-          "confidence": "low",
-          "source": {
-            "url": "https://doi.org/10.1155/2014/439278",
-            "title": "On the Effects of Modeling As-Manufactured Geometry: Toward Digital Twin"
-          }
-        },
-        {
           "level": 4,
           "reached_on": "2015-09-01",
           "event": "Researchers published a sensor-data-driven model of a full-scale wind turbine blade, applied to an actual fatigue test of the blade, that predicted where damage formed and how it progressed to failure.",
@@ -5074,6 +5200,58 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Microbes in the rumen, the first stomach, produce methane as they break down feed, and the animal releases it mostly by burping. The additives go into the ration and interfere with this process. One compound, 3-nitrooxypropanol, blocks an enzyme that forms methane. Red seaweed of the genus Asparagopsis, which contains bromoform, offers another route.",
         "These additives aim to cut a major source of farm greenhouse gas without shrinking the herd. Because they work through feed, grazing animals are harder to dose than animals given a prepared ration."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1967-07",
+          "event": "T. Bauchop reported that very low concentrations of chloroform and carbon tetrachloride suppressed methane formation by rumen microbes in laboratory experiments.",
+          "confidence": "high",
+          "source": {
+            "url": "https://europepmc.org/article/MED/6067522",
+            "title": "Inhibition of Rumen Methanogenesis by Methane Analogues"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1969-12-03",
+          "event": "Smith Kline & French filed a patent describing a 60-day pen trial in which feeder lambs were fed a chloral-starch additive designed to suppress rumen methane.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3615649A/en",
+            "title": "US3615649A - Polyhalohemiacetals of saccharides"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-11",
+          "event": "Feedlot Health Management Services began a trial of 3-nitrooxypropanol at a commercial beef feedlot near Nanton, Alberta, with 4,048 steers assigned to the studies.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.frontiersin.org/articles/10.3389/fanim.2021.641590",
+            "title": "Frontiers in Animal Science article on 3-nitrooxypropanol at a commercial feedlot"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-09",
+          "event": "DSM received full regulatory approval in Brazil and Chile for Bovaer, its methane-reducing feed additive.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.dsm-firmenich.com/anh/news/press-releases/2021/2021-09-09-dsm-receives-first-full-market-authorizations-for-methane-reducing-feed-additive-bovaer-for-beef-and-dairy-in-brazil-and-chile.html",
+            "title": null
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10-01",
+          "event": "About 1,400 of Denmark's roughly 2,000 dairy farmers were thought to have started feeding the methane-reducing additive Bovaer as a new national rule took effect.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.thefencepost.com/news/angry-danish-dairy-farmers-stop-feeding-bovaer-accusing-it-of-poisoning-their-cattle/",
+            "title": "Angry Danish dairy farmers stop feeding Bovaer accusing it of poisoning their cattle"
+          }
+        }
       ],
       "forecasts": [
         {
@@ -5203,124 +5381,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-508"
-        }
-      ]
-    },
-    "tech:regenerative-agriculture-at-scale-6460c270-18f9-4c91-af2d-d565415f5a3d": {
-      "level": 8,
-      "explainer": "regenerative-agriculture-at-scale",
-      "explainer_text": {
-        "headline": "Satellites and soil sensors turn healthier soil into a measured result that farmers can sell.",
-        "caption": "Digital verification opens carbon markets to farmers, though carbon below ground is still hard to measure accurately."
-      },
-      "description": [
-        "It works in real use, and early adopters use it in the United States: 10.5% of U.S. cropland area.",
-        "No record yet: Cost, Barriers, Dependencies.",
-        "Plants turn sunlight and carbon dioxide into carbohydrates and pass some to soil microbes through their roots and dead material. Microbial carbon, fungal threads and roots then bind soil particles into small clumps. Organic matter enclosed in these clumps is harder for microbes to reach, so it decomposes more slowly.",
-        "The aim is to store carbon, support biodiversity and reduce spending on farm inputs, instead of drawing down the soil year after year. Stored carbon is fragile: a single tillage pass can trigger microbial activity that releases it again."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1940",
-          "event": "Howard's An Agricultural Testament set out the principle that organic matter and living soil fertility were neglected, the base of the early organic and regenerative movement.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7617516",
-            "title": "Humus gnosis: soil fertility, research and funding in the life of Sir Albert Howard"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1983",
-          "event": "Robert Rodale defined regenerative agriculture; Richard Harwood presented an international overview with a ten-point regenerative agriculture philosophy (Tanzania workshop, May 1983).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8023280",
-            "title": "Regenerative agriculture: review of the term's origin and definitions (PMC8023280)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1987",
-          "event": "Doran, Fraser, Culik and Liebhardt published soil data from the Rodale conversion experiment in Pennsylvania: legume cover crops in low-input systems raised soil microbial biomass and potentially mineralizable nitrogen.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.cambridge.org/core/journals/american-journal-of-alternative-agriculture/article/influence-of-alternative-and-conventional-agricultural-management-on-soil-microbial-processes-and-nitrogen-availability/C6AF2022498791339CBC485594BD8904",
-            "title": "Influence of alternative and conventional agricultural management on soil microbial processes and nitrogen availability"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1989",
-          "event": "Liebhardt and colleagues reported a 5-year cropping system experiment, begun in 1981, that tested rotations, legumes and manure together as whole low-input systems during conversion from conventional farming.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/fr/records/65de54090f3e94b9e5cd898b",
-            "title": "Crop Production During Conversion from Conventional to Low-Input Methods"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2013",
-          "event": "The Marin Carbon Project launched a carbon farming programme on three demonstration ranches (Stemple Creek, Straus Dairy, Corda), with carbon farm plans and compost applied to rangeland to sequester soil carbon.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://toolkit.climate.gov/case-study/ranchers-marin-county-consider-carbon-credits",
-            "title": "Ranchers in Marin County Consider Carbon Credits"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-06-29",
-          "event": "Indigo Ag sold its first verified soil carbon credits (19,000 credits from 175 farmers' regenerative practices) to 17 buyers, paying farmers $30 per credit.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.dtnpf.com/agriculture/web/ag/crops/article/2022/06/29/indigo-ag-rolls-carbon-credit-sale",
-            "title": "Indigo Touts Verified Ag Carbon Credits"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2022,
-          "statement": "Regenerative Agriculture",
-          "verdict": "persisted",
-          "about": {
-            "title": "Regenerative Agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-512"
-        },
-        {
-          "year": 2023,
-          "statement": "Regenerative agriculture describes farming and grazing practices that rebuild soil’s organic matter and restore degraded soil biodiversity.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Regenerative Agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-056"
-        },
-        {
-          "year": 2024,
-          "statement": "Regenerative agriculture describes farming and grazing practices that rebuild soil organic matter and restore degraded soil biodiversity.",
-          "verdict": null,
-          "about": {
-            "title": "Regenerative Agriculture",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-222"
-        },
-        {
-          "year": 2025,
-          "statement": "Regenerative agriculture includes farming and grazing practices that rebuild soil organic matter and restore degraded soil biodiversity.",
-          "verdict": null,
-          "about": {
-            "title": "Regenerative Farming Goes Mainstream",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-275"
         }
       ]
     },
@@ -5747,6 +5807,112 @@
         }
       ]
     },
+    "tech:regenerative-agriculture-at-scale-6460c270-18f9-4c91-af2d-d565415f5a3d": {
+      "level": 9,
+      "explainer": "regenerative-agriculture-at-scale",
+      "explainer_text": {
+        "headline": "Satellites and soil sensors turn healthier soil into a measured result that farmers can sell.",
+        "caption": "Digital verification opens carbon markets to farmers, though carbon below ground is still hard to measure accurately."
+      },
+      "description": [
+        "It is fully proven, and it is the standard choice: 61% of area under annual crops in Brazil.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "A no-till seeder opens a narrow slot, places seed and fertilizer, and leaves the rest of the soil undisturbed. Residues stay on top as a cover that reduces erosion, lets more water soak in and holds nutrients. Conservation agriculture pairs this method with permanent soil cover and crop rotation or diversification.",
+        "Farmers use it to protect soil and water while growing crops without the disturbance of plowing. Giving up the plow can make weeds harder to control, especially when fields lack crop rotation and lasting cover."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1944",
+          "event": "Purdue University began the first experiments planting row crops in uncultivated soil.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.thehenryford.org/collections/explore/articles/getting-seeds-in-the-ground-urgent-business",
+            "title": "Getting Seeds in the Ground: Urgent Business"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1948-09-29",
+          "event": "Edward Dewey filed a US patent for a machine that plants crops through a living cover crop or trash mulch without turning the soil, tilling at most a narrow strip.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2556072A/en",
+            "title": "US2556072A - Planter"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1961",
+          "event": "Kentucky farmers, including Harry Young, toured the working no-till plots at the University of Illinois Dixon Springs center and learned the method there.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://news.mgcafe.uky.edu/article/no-tillage-agriculture-legacy-born-kentucky",
+            "title": "No-tillage agriculture: A legacy born in Kentucky"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1962",
+          "event": "Ohio State agricultural engineer W. H. Johnson modified a planter to work without tillage for the no-till experiments of Glover Triplett and David Van Doren.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ocj.com/2018/06/transitions-of-no-till/",
+            "title": "Transitions of no-till"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1962",
+          "event": "Ohio researchers started field experiments at Wooster on how tillage, including no-till, and crop rotation affect yields.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ocj.com/2018/06/transitions-of-no-till/",
+            "title": "Transitions of no-till"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1962",
+          "event": "North Carolina dairy farmer John Kirkpatrick planted corn into old fescue sod with a machine he built, which disturbed only a few inches of soil.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.dncr.nc.gov/blog/2024/01/23/no-till-farming-p-85",
+            "title": "No-Till Farming (P-85)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1962",
+          "event": "Farmer Harry Young Jr. no-tilled about 0.7 acre of corn on the family farm near Herndon, Kentucky, with a home-built planter.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2019/02/15/till-pioneer-modern-day-high-tech",
+            "title": "A Family Tradition"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1966",
+          "event": "Allis-Chalmers released its two-row No-Til planter, described as the first commercially available and successful no-till planter.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.thehenryford.org/collections/explore/articles/getting-seeds-in-the-ground-urgent-business",
+            "title": "Getting Seeds in the Ground: Urgent Business"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1999",
+          "event": "No-till was in routine use worldwide, on about 45 million hectares in 1999.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/No-till_farming",
+            "title": "No-till farming"
+          }
+        }
+      ]
+    },
     "tech:autonomous-factory-orchestration-platforms-0364aded-b418-4c4a-a56d-1b4bd0ac7eaa": {
       "level": 7,
       "explainer": "autonomous-factory-orchestration-platforms",
@@ -5812,182 +5978,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2021-001"
-        }
-      ]
-    },
-    "tech:self-optimizing-production-lines-a5f1463b-985f-437d-a7f9-c062b109cbe9": {
-      "level": 6,
-      "explainer": "self-optimizing-production-lines",
-      "explainer_text": {
-        "headline": "The line measures its own work and uses AI to retune itself as conditions change.",
-        "caption": "Drift such as equipment wear can be corrected without human oversight, which limits the losses of a fixed setting."
-      },
-      "description": [
-        "A full prototype has been shown to work, and commercial use is at an early stage: 201 lighthouse sites.",
-        "No record yet: Cost, Barriers, Fiction, Dependencies.",
-        "Sensors along a self-optimizing line record vibration, temperature, material flow, energy use and product quality. Machine learning models search this data for drift and small inefficiencies, such as a slow robotic arm. A closed control loop then changes the settings, measures the result and learns from it.",
-        "The aim is to limit waste when material varies, equipment wears or demand shifts, whereas a conventional line keeps the settings chosen at setup. The limit is that automated adjustments need guardrails, human override and engineering checks."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1950-06-24",
-          "event": "Draper and Li filed a US patent for a control system that continually adjusts an input, for example the air-fuel ratio of an engine, to hold a measured output such as torque at its maximum. This is the optimalizing (self-optimizing) control principle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US2628606",
-            "title": "US2628606 Control system"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1987-11",
-          "event": "Chou H. Li filed a US patent (priority 1987-11-16, granted 1992-01-07) for a self-optimizing method and machine. It plans statistically designed experiments on control variables and learns knowledge bases from them. The main example is a self-optimizing furnace for iron-base alloys.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US5079690A/en",
-            "title": "US5079690A - Self-optimizing method and machine"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-04",
-          "event": "Chiang et al. published a neural-network adaptive control with optimization system for end milling. One network learns the process, and another computes on-line the cutting parameters that maximize removal rate. End-milling experiments confirmed it.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ir.lib.nycu.edu.tw/handle/11536/1991?locale=en",
-            "title": "Adaptive-Control Optimization in End Milling Using Neural Networks (Int. J. Machine Tools & Manufacture 35(4), 1995)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2012-03",
-          "event": "EU FP7 project LEARNFORM (2009-04 to 2012-03, Fraunhofer) built a self-learning deep-drawing prototype. Sensor-equipped tools fed a supervisory controller that adjusts set points on the IWU demonstrator press. The partners tested the algorithms on two work pieces.",
-          "confidence": "low",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/228346/reporting",
-            "title": "Final Report Summary - LEARNFORM (Self-learning sheet metal forming system)"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2013-01",
-          "event": "The EU FP7 SELF-LEARNING project (2009-11 to 2013-01) built a context extractor, an adapter that changes control parameters and maintenance plans, and a self-learning module. It was deployed to three solutions and tested by users in three industrial application cases. The partners are not named.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/228857/reporting",
-            "title": "Final Report Summary - SELF-LEARNING (Reliable Self-Learning Production Systems Based on Context Aware Services)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2015-04",
-          "event": "EU FP7 project IFaCOM (2011-11 to 2015-04, coordinated by NTNU) developed a self-optimization method that outputs process parameter adjustments. Partners demonstrated it in end-user cases, among them a turbine rear frame assembly demonstrator at GKN Aerospace Norway.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cordis.europa.eu/project/id/285489/reporting",
-            "title": "Final Report Summary - IFACOM (Intelligent Fault Correction and self Optimizing Manufacturing systems)"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Self-learning, reconfigurable robots will drive automation of physical processes beyond routine activities to include less predictable ones",
-          "verdict": "faded",
-          "about": {
-            "title": "Process automation and virtualization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2021-001"
-        },
-        {
-          "year": 2024,
-          "statement": "To tap into AI’s potential, leading companies like Foxconn and NVIDIA are collaborating to build a new generation of data centers purpose-built for AI workloads.",
-          "verdict": null,
-          "about": {
-            "title": "Manufacturing Intelligence",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-447"
-        }
-      ]
-    },
-    "tech:cold-chain-route-optimization-103c26bf-77ea-46c6-acc6-68e137052cae": {
-      "level": 7,
-      "explainer": "cold-chain-route-optimization",
-      "explainer_text": {
-        "headline": "The route changes in transit when heat threatens the cargo, even if the new way is longer.",
-        "caption": "The plan has to balance cargo temperature, delivery time and refrigeration energy, and a gain in one can cost another."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
-        "The routing software reads sensors that track the temperature of the cargo during a trip. It combines these readings with the outside temperature and the thermal properties of the goods. It then plans a route and revises it in transit, sometimes choosing a longer way when heat threatens the load.",
-        "The job is to deliver perishables in good condition, where ordinary route planning seeks mainly a short or fast trip. Its goals pull against each other, so better temperature control can take more time or energy."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2007-05",
-          "event": "Hsu, Hung and Li publish a stochastic VRP with time windows for perishable food that includes time-varying temperature and energy cost, with algorithms and computational results.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ir.lib.nycu.edu.tw/handle/11536/10816",
-            "title": "Vehicle routing problem with time-windows for perishable food delivery"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2017-12-21",
-          "event": "The Cool Routing system for refrigerated electric-vehicle delivery routes is trialled in real home deliveries from a Consum store in central Valencia, operated by CADE Logistics.",
-          "confidence": "high",
-          "source": {
-            "url": "https://itene.com/actualidad/pruebas-optimizar-reparto-mercancias-vehiculos-electricos/",
-            "title": "Consum colabora en pruebas para optimizar el reparto de mercancías con vehículos eléctricos"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cold chains are temperaturecontrolled supply chains—critical for goods such as medications, produce, and frozen foods.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Rethinking the Cold Chain",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-367"
-        },
-        {
-          "year": 2022,
-          "statement": "From groceries to vaccines and gene therapies, the cold chain is becoming a larger part of our everyday supply chain.",
-          "verdict": "faded",
-          "about": {
-            "title": "Rethinking the Cold Chain",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-360"
-        },
-        {
-          "year": 2024,
-          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
-        },
-        {
-          "year": 2025,
-          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
-          "verdict": null,
-          "about": {
-            "title": "Real-Time Optimization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
         }
       ]
     },
@@ -6098,26 +6088,182 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-374"
         }
       ]
-    }
-  },
-  "compare_finding": {
-    "text": "Farming in Brazil emits more greenhouse gas than in 2015, in the Netherlands and Denmark less.",
-    "line": "Greenhouse gases from farming",
-    "since": 2015,
-    "share": false,
-    "maps": {
-      "netherlands-foodtech": {
-        "from": 19.17,
-        "to": 17.73
+    },
+    "tech:cold-chain-route-optimization-103c26bf-77ea-46c6-acc6-68e137052cae": {
+      "level": 7,
+      "explainer": "cold-chain-route-optimization",
+      "explainer_text": {
+        "headline": "The route changes in transit when heat threatens the cargo, even if the new way is longer.",
+        "caption": "The plan has to balance cargo temperature, delivery time and refrigeration energy, and a gain in one can cost another."
       },
-      "denmark-foodtech": {
-        "from": 12.78,
-        "to": 11.35
+      "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
+        "The routing software reads sensors that track the temperature of the cargo during a trip. It combines these readings with the outside temperature and the thermal properties of the goods. It then plans a route and revises it in transit, sometimes choosing a longer way when heat threatens the load.",
+        "The job is to deliver perishables in good condition, where ordinary route planning seeks mainly a short or fast trip. Its goals pull against each other, so better temperature control can take more time or energy."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2007-05",
+          "event": "Hsu, Hung and Li publish a stochastic VRP with time windows for perishable food that includes time-varying temperature and energy cost, with algorithms and computational results.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ir.lib.nycu.edu.tw/handle/11536/10816",
+            "title": "Vehicle routing problem with time-windows for perishable food delivery"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2017-12-21",
+          "event": "The Cool Routing system for refrigerated electric-vehicle delivery routes is trialled in real home deliveries from a Consum store in central Valencia, operated by CADE Logistics.",
+          "confidence": "high",
+          "source": {
+            "url": "https://itene.com/actualidad/pruebas-optimizar-reparto-mercancias-vehiculos-electricos/",
+            "title": "Consum colabora en pruebas para optimizar el reparto de mercancías con vehículos eléctricos"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cold chains are temperaturecontrolled supply chains—critical for goods such as medications, produce, and frozen foods.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Rethinking the Cold Chain",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-367"
+        },
+        {
+          "year": 2022,
+          "statement": "From groceries to vaccines and gene therapies, the cold chain is becoming a larger part of our everyday supply chain.",
+          "verdict": "faded",
+          "about": {
+            "title": "Rethinking the Cold Chain",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-360"
+        },
+        {
+          "year": 2024,
+          "statement": "Companies can increase the control of the flow of goods, maximize fuel efficiency, and increase sustainability when they are able to optimize routes in real time, while still delivering their goods on time.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-666"
+        },
+        {
+          "year": 2025,
+          "statement": "The ability to optimize logistics in the moment positions companies to make the most of their container space, better allocate resources to reduce costs, and scale their supply chains.",
+          "verdict": null,
+          "about": {
+            "title": "Real-Time Optimization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-647"
+        }
+      ]
+    },
+    "tech:self-optimizing-production-lines-a5f1463b-985f-437d-a7f9-c062b109cbe9": {
+      "level": 6,
+      "explainer": "self-optimizing-production-lines",
+      "explainer_text": {
+        "headline": "The line measures its own work and uses AI to retune itself as conditions change.",
+        "caption": "Drift such as equipment wear can be corrected without human oversight, which limits the losses of a fixed setting."
       },
-      "brazil-foodtech": {
-        "from": 551.91,
-        "to": 626.71
-      }
+      "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage: 201 lighthouse sites.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
+        "Sensors along a self-optimizing line record vibration, temperature, material flow, energy use and product quality. Machine learning models search this data for drift and small inefficiencies, such as a slow robotic arm. A closed control loop then changes the settings, measures the result and learns from it.",
+        "The aim is to limit waste when material varies, equipment wears or demand shifts, whereas a conventional line keeps the settings chosen at setup. The limit is that automated adjustments need guardrails, human override and engineering checks."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1950-06-24",
+          "event": "Draper and Li filed a US patent for a control system that continually adjusts an input, for example the air-fuel ratio of an engine, to hold a measured output such as torque at its maximum. This is the optimalizing (self-optimizing) control principle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2628606",
+            "title": "US2628606 Control system"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1987-11",
+          "event": "Chou H. Li filed a US patent (priority 1987-11-16, granted 1992-01-07) for a self-optimizing method and machine. It plans statistically designed experiments on control variables and learns knowledge bases from them. The main example is a self-optimizing furnace for iron-base alloys.",
+          "confidence": "low",
+          "source": {
+            "url": "https://patents.google.com/patent/US5079690A/en",
+            "title": "US5079690A - Self-optimizing method and machine"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-04",
+          "event": "Chiang et al. published a neural-network adaptive control with optimization system for end milling. One network learns the process, and another computes on-line the cutting parameters that maximize removal rate. End-milling experiments confirmed it.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ir.lib.nycu.edu.tw/handle/11536/1991?locale=en",
+            "title": "Adaptive-Control Optimization in End Milling Using Neural Networks (Int. J. Machine Tools & Manufacture 35(4), 1995)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2012-03",
+          "event": "EU FP7 project LEARNFORM (2009-04 to 2012-03, Fraunhofer) built a self-learning deep-drawing prototype. Sensor-equipped tools fed a supervisory controller that adjusts set points on the IWU demonstrator press. The partners tested the algorithms on two work pieces.",
+          "confidence": "low",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/228346/reporting",
+            "title": "Final Report Summary - LEARNFORM (Self-learning sheet metal forming system)"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2013-01",
+          "event": "The EU FP7 SELF-LEARNING project (2009-11 to 2013-01) built a context extractor, an adapter that changes control parameters and maintenance plans, and a self-learning module. It was deployed to three solutions and tested by users in three industrial application cases. The partners are not named.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/228857/reporting",
+            "title": "Final Report Summary - SELF-LEARNING (Reliable Self-Learning Production Systems Based on Context Aware Services)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-04",
+          "event": "EU FP7 project IFaCOM (2011-11 to 2015-04, coordinated by NTNU) developed a self-optimization method that outputs process parameter adjustments. Partners demonstrated it in end-user cases, among them a turbine rear frame assembly demonstrator at GKN Aerospace Norway.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cordis.europa.eu/project/id/285489/reporting",
+            "title": "Final Report Summary - IFACOM (Intelligent Fault Correction and self Optimizing Manufacturing systems)"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Self-learning, reconfigurable robots will drive automation of physical processes beyond routine activities to include less predictable ones",
+          "verdict": "faded",
+          "about": {
+            "title": "Process automation and virtualization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mckinsey-tech-trends-2021-001"
+        },
+        {
+          "year": 2024,
+          "statement": "To tap into AI’s potential, leading companies like Foxconn and NVIDIA are collaborating to build a new generation of data centers purpose-built for AI workloads.",
+          "verdict": null,
+          "about": {
+            "title": "Manufacturing Intelligence",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-447"
+        }
+      ]
     }
   }
 }
